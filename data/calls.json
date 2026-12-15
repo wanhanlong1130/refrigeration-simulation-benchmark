@@ -1,0 +1,3267 @@
+{
+  "CL1_01": {
+    "calls": [
+      {
+        "tool": "cycle",
+        "arguments": {
+          "Te_C": -8,
+          "Tc_C": 32,
+          "fluid": "R134a",
+          "superheat_K": 5,
+          "subcooling_K": 5,
+          "isentropic_efficiency": 0.72,
+          "motor_efficiency": 0.9,
+          "volumetric_efficiency": 0.85,
+          "displacement_cm3_rev": 90,
+          "speed_rpm": 1000
+        }
+      }
+    ],
+    "returns": [
+      {
+        "cooling_kW": 2.1638644443885355,
+        "power_kW": 0.5863624375192619,
+        "cop": 3.690319000554078
+      }
+    ]
+  },
+  "CL1_02": {
+    "calls": [
+      {
+        "tool": "cycle",
+        "arguments": {
+          "Te_C": -3,
+          "Tc_C": 40,
+          "fluid": "R134a",
+          "superheat_K": 5,
+          "subcooling_K": 5,
+          "isentropic_efficiency": 0.72,
+          "motor_efficiency": 0.9,
+          "volumetric_efficiency": 0.85,
+          "displacement_cm3_rev": 90,
+          "speed_rpm": 1000
+        }
+      }
+    ],
+    "returns": [
+      {
+        "cooling_kW": 2.4568503044551653,
+        "power_kW": 0.7212271008090915,
+        "cop": 3.4064863920102364
+      }
+    ]
+  },
+  "CL1_03": {
+    "calls": [
+      {
+        "tool": "cycle",
+        "arguments": {
+          "Te_C": 2,
+          "Tc_C": 35,
+          "fluid": "R134a",
+          "superheat_K": 5,
+          "subcooling_K": 5,
+          "isentropic_efficiency": 0.72,
+          "motor_efficiency": 0.9,
+          "volumetric_efficiency": 0.85,
+          "displacement_cm3_rev": 90,
+          "speed_rpm": 1000
+        }
+      }
+    ],
+    "returns": [
+      {
+        "cooling_kW": 3.1240728165375637,
+        "power_kW": 0.6558530839146355,
+        "cop": 4.763372915608927
+      }
+    ]
+  },
+  "CL1_04": {
+    "calls": [
+      {
+        "tool": "cycle",
+        "arguments": {
+          "Te_C": 5,
+          "Tc_C": 43,
+          "fluid": "R134a",
+          "superheat_K": 5,
+          "subcooling_K": 5,
+          "isentropic_efficiency": 0.72,
+          "motor_efficiency": 0.9,
+          "volumetric_efficiency": 0.85,
+          "displacement_cm3_rev": 90,
+          "speed_rpm": 1000
+        }
+      }
+    ],
+    "returns": [
+      {
+        "cooling_kW": 3.2485893250941196,
+        "power_kW": 0.8045802803834552,
+        "cop": 4.037619867523814
+      }
+    ]
+  },
+  "CL1_05": {
+    "calls": [
+      {
+        "tool": "cycle",
+        "arguments": {
+          "Te_C": 10,
+          "Tc_C": 49,
+          "fluid": "R134a",
+          "superheat_K": 5,
+          "subcooling_K": 5,
+          "isentropic_efficiency": 0.72,
+          "motor_efficiency": 0.9,
+          "volumetric_efficiency": 0.85,
+          "displacement_cm3_rev": 90,
+          "speed_rpm": 1000
+        }
+      }
+    ],
+    "returns": [
+      {
+        "cooling_kW": 3.681301024686218,
+        "power_kW": 0.9350539096486875,
+        "cop": 3.9369933505431067
+      }
+    ]
+  },
+  "CL1_06": {
+    "calls": [
+      {
+        "tool": "cycle",
+        "arguments": {
+          "Te_C": -8,
+          "Tc_C": 32,
+          "fluid": "R290",
+          "superheat_K": 5,
+          "subcooling_K": 5,
+          "isentropic_efficiency": 0.72,
+          "motor_efficiency": 0.9,
+          "volumetric_efficiency": 0.85,
+          "displacement_cm3_rev": 90,
+          "speed_rpm": 1000
+        }
+      }
+    ],
+    "returns": [
+      {
+        "cooling_kW": 3.068152653608565,
+        "power_kW": 0.8414112915690319,
+        "cop": 3.6464362724288972
+      }
+    ]
+  },
+  "CL1_07": {
+    "calls": [
+      {
+        "tool": "cycle",
+        "arguments": {
+          "Te_C": -3,
+          "Tc_C": 40,
+          "fluid": "R290",
+          "superheat_K": 5,
+          "subcooling_K": 5,
+          "isentropic_efficiency": 0.72,
+          "motor_efficiency": 0.9,
+          "volumetric_efficiency": 0.85,
+          "displacement_cm3_rev": 90,
+          "speed_rpm": 1000
+        }
+      }
+    ],
+    "returns": [
+      {
+        "cooling_kW": 3.3799213945687,
+        "power_kW": 1.0072867208070215,
+        "cop": 3.3554710141128066
+      }
+    ]
+  },
+  "CL1_08": {
+    "calls": [
+      {
+        "tool": "cycle",
+        "arguments": {
+          "Te_C": 2,
+          "Tc_C": 35,
+          "fluid": "R290",
+          "superheat_K": 5,
+          "subcooling_K": 5,
+          "isentropic_efficiency": 0.72,
+          "motor_efficiency": 0.9,
+          "volumetric_efficiency": 0.85,
+          "displacement_cm3_rev": 90,
+          "speed_rpm": 1000
+        }
+      }
+    ],
+    "returns": [
+      {
+        "cooling_kW": 4.185297167920307,
+        "power_kW": 0.8913007439273819,
+        "cop": 4.695718248229468
+      }
+    ]
+  },
+  "CL1_09": {
+    "calls": [
+      {
+        "tool": "cycle",
+        "arguments": {
+          "Te_C": 5,
+          "Tc_C": 43,
+          "fluid": "R290",
+          "superheat_K": 5,
+          "subcooling_K": 5,
+          "isentropic_efficiency": 0.72,
+          "motor_efficiency": 0.9,
+          "volumetric_efficiency": 0.85,
+          "displacement_cm3_rev": 90,
+          "speed_rpm": 1000
+        }
+      }
+    ],
+    "returns": [
+      {
+        "cooling_kW": 4.278456844970117,
+        "power_kW": 1.0781727894752242,
+        "cop": 3.968247841844124
+      }
+    ]
+  },
+  "CL1_10": {
+    "calls": [
+      {
+        "tool": "cycle",
+        "arguments": {
+          "Te_C": 10,
+          "Tc_C": 49,
+          "fluid": "R290",
+          "superheat_K": 5,
+          "subcooling_K": 5,
+          "isentropic_efficiency": 0.72,
+          "motor_efficiency": 0.9,
+          "volumetric_efficiency": 0.85,
+          "displacement_cm3_rev": 90,
+          "speed_rpm": 1000
+        }
+      }
+    ],
+    "returns": [
+      {
+        "cooling_kW": 4.721466524097878,
+        "power_kW": 1.2241264347378555,
+        "cop": 3.857008875973642
+      }
+    ]
+  },
+  "CL2_01": {
+    "calls": [
+      {
+        "tool": "cycle",
+        "arguments": {
+          "Te_C": -6,
+          "Tc_C": 31,
+          "fluid": "R134a",
+          "superheat_K": 5,
+          "subcooling_K": 5,
+          "isentropic_efficiency": 0.72,
+          "motor_efficiency": 0.9,
+          "volumetric_efficiency": 0.85,
+          "displacement_cm3_rev": 90,
+          "speed_rpm": 1000
+        }
+      },
+      {
+        "tool": "cycle",
+        "arguments": {
+          "Te_C": -6,
+          "Tc_C": 38,
+          "fluid": "R134a",
+          "superheat_K": 5,
+          "subcooling_K": 5,
+          "isentropic_efficiency": 0.72,
+          "motor_efficiency": 0.9,
+          "volumetric_efficiency": 0.85,
+          "displacement_cm3_rev": 90,
+          "speed_rpm": 1000
+        }
+      }
+    ],
+    "returns": [
+      {
+        "cooling_kW": 2.367244055639287,
+        "power_kW": 0.580539591173657,
+        "cop": 4.077661698926529
+      },
+      {
+        "cooling_kW": 2.2210138556550025,
+        "power_kW": 0.6753237746266414,
+        "cop": 3.2888133649417415
+      }
+    ]
+  },
+  "CL2_02": {
+    "calls": [
+      {
+        "tool": "cycle",
+        "arguments": {
+          "Te_C": -1,
+          "Tc_C": 36,
+          "fluid": "R134a",
+          "superheat_K": 5,
+          "subcooling_K": 5,
+          "isentropic_efficiency": 0.72,
+          "motor_efficiency": 0.9,
+          "volumetric_efficiency": 0.85,
+          "displacement_cm3_rev": 90,
+          "speed_rpm": 1000
+        }
+      },
+      {
+        "tool": "cycle",
+        "arguments": {
+          "Te_C": -1,
+          "Tc_C": 43,
+          "fluid": "R134a",
+          "superheat_K": 5,
+          "subcooling_K": 5,
+          "isentropic_efficiency": 0.72,
+          "motor_efficiency": 0.9,
+          "volumetric_efficiency": 0.85,
+          "displacement_cm3_rev": 90,
+          "speed_rpm": 1000
+        }
+      }
+    ],
+    "returns": [
+      {
+        "cooling_kW": 2.758784653417983,
+        "power_kW": 0.66889333323613,
+        "cop": 4.124401479785848
+      },
+      {
+        "cooling_kW": 2.5813207429308305,
+        "power_kW": 0.7777567955042698,
+        "cop": 3.3189304906776083
+      }
+    ]
+  },
+  "CL2_03": {
+    "calls": [
+      {
+        "tool": "cycle",
+        "arguments": {
+          "Te_C": 3,
+          "Tc_C": 39,
+          "fluid": "R134a",
+          "superheat_K": 5,
+          "subcooling_K": 5,
+          "isentropic_efficiency": 0.72,
+          "motor_efficiency": 0.9,
+          "volumetric_efficiency": 0.85,
+          "displacement_cm3_rev": 90,
+          "speed_rpm": 1000
+        }
+      },
+      {
+        "tool": "cycle",
+        "arguments": {
+          "Te_C": 3,
+          "Tc_C": 46,
+          "fluid": "R134a",
+          "superheat_K": 5,
+          "subcooling_K": 5,
+          "isentropic_efficiency": 0.72,
+          "motor_efficiency": 0.9,
+          "volumetric_efficiency": 0.85,
+          "displacement_cm3_rev": 90,
+          "speed_rpm": 1000
+        }
+      }
+    ],
+    "returns": [
+      {
+        "cooling_kW": 3.1291655541429515,
+        "power_kW": 0.727797397700697,
+        "cop": 4.299500883115008
+      },
+      {
+        "cooling_kW": 2.9234342003296607,
+        "power_kW": 0.8496976448175344,
+        "cop": 3.4405582010968665
+      }
+    ]
+  },
+  "CL2_04": {
+    "calls": [
+      {
+        "tool": "cycle",
+        "arguments": {
+          "Te_C": 7,
+          "Tc_C": 41,
+          "fluid": "R134a",
+          "superheat_K": 5,
+          "subcooling_K": 5,
+          "isentropic_efficiency": 0.72,
+          "motor_efficiency": 0.9,
+          "volumetric_efficiency": 0.85,
+          "displacement_cm3_rev": 90,
+          "speed_rpm": 1000
+        }
+      },
+      {
+        "tool": "cycle",
+        "arguments": {
+          "Te_C": 7,
+          "Tc_C": 48,
+          "fluid": "R134a",
+          "superheat_K": 5,
+          "subcooling_K": 5,
+          "isentropic_efficiency": 0.72,
+          "motor_efficiency": 0.9,
+          "volumetric_efficiency": 0.85,
+          "displacement_cm3_rev": 90,
+          "speed_rpm": 1000
+        }
+      }
+    ],
+    "returns": [
+      {
+        "cooling_kW": 3.5670496021546625,
+        "power_kW": 0.7682134681321974,
+        "cop": 4.6433052141450215
+      },
+      {
+        "cooling_kW": 3.3301465053152546,
+        "power_kW": 0.9051785223464177,
+        "cop": 3.67899416866719
+      }
+    ]
+  },
+  "CL2_05": {
+    "calls": [
+      {
+        "tool": "cycle",
+        "arguments": {
+          "Te_C": 9,
+          "Tc_C": 44,
+          "fluid": "R134a",
+          "superheat_K": 5,
+          "subcooling_K": 5,
+          "isentropic_efficiency": 0.72,
+          "motor_efficiency": 0.9,
+          "volumetric_efficiency": 0.85,
+          "displacement_cm3_rev": 90,
+          "speed_rpm": 1000
+        }
+      },
+      {
+        "tool": "cycle",
+        "arguments": {
+          "Te_C": 9,
+          "Tc_C": 51,
+          "fluid": "R134a",
+          "superheat_K": 5,
+          "subcooling_K": 5,
+          "isentropic_efficiency": 0.72,
+          "motor_efficiency": 0.9,
+          "volumetric_efficiency": 0.85,
+          "displacement_cm3_rev": 90,
+          "speed_rpm": 1000
+        }
+      }
+    ],
+    "returns": [
+      {
+        "cooling_kW": 3.7308902337945464,
+        "power_kW": 0.8293678331099114,
+        "cop": 4.49847472357915
+      },
+      {
+        "cooling_kW": 3.4752332146286666,
+        "power_kW": 0.9722639562996677,
+        "cop": 3.5743721569757985
+      }
+    ]
+  },
+  "CL2_06": {
+    "calls": [
+      {
+        "tool": "cycle",
+        "arguments": {
+          "Te_C": -6,
+          "Tc_C": 31,
+          "fluid": "R134a",
+          "superheat_K": 5,
+          "subcooling_K": 5,
+          "isentropic_efficiency": 0.72,
+          "motor_efficiency": 0.9,
+          "volumetric_efficiency": 0.85,
+          "displacement_cm3_rev": 90,
+          "speed_rpm": 1000
+        }
+      },
+      {
+        "tool": "cycle",
+        "arguments": {
+          "Te_C": -6,
+          "Tc_C": 31,
+          "fluid": "R134a",
+          "superheat_K": 5,
+          "subcooling_K": 5,
+          "isentropic_efficiency": 0.62,
+          "motor_efficiency": 0.9,
+          "volumetric_efficiency": 0.85,
+          "displacement_cm3_rev": 90,
+          "speed_rpm": 1000
+        }
+      }
+    ],
+    "returns": [
+      {
+        "cooling_kW": 2.367244055639287,
+        "power_kW": 0.580539591173657,
+        "cop": 4.077661698926529
+      },
+      {
+        "cooling_kW": 2.367244055639287,
+        "power_kW": 0.6741750091048919,
+        "cop": 3.5113197962978444
+      }
+    ]
+  },
+  "CL2_07": {
+    "calls": [
+      {
+        "tool": "cycle",
+        "arguments": {
+          "Te_C": -1,
+          "Tc_C": 36,
+          "fluid": "R134a",
+          "superheat_K": 5,
+          "subcooling_K": 5,
+          "isentropic_efficiency": 0.72,
+          "motor_efficiency": 0.9,
+          "volumetric_efficiency": 0.85,
+          "displacement_cm3_rev": 90,
+          "speed_rpm": 1000
+        }
+      },
+      {
+        "tool": "cycle",
+        "arguments": {
+          "Te_C": -1,
+          "Tc_C": 36,
+          "fluid": "R134a",
+          "superheat_K": 5,
+          "subcooling_K": 5,
+          "isentropic_efficiency": 0.62,
+          "motor_efficiency": 0.9,
+          "volumetric_efficiency": 0.85,
+          "displacement_cm3_rev": 90,
+          "speed_rpm": 1000
+        }
+      }
+    ],
+    "returns": [
+      {
+        "cooling_kW": 2.758784653417983,
+        "power_kW": 0.66889333323613,
+        "cop": 4.124401479785848
+      },
+      {
+        "cooling_kW": 2.758784653417983,
+        "power_kW": 0.7767793547258283,
+        "cop": 3.5515679409267027
+      }
+    ]
+  },
+  "CL2_08": {
+    "calls": [
+      {
+        "tool": "cycle",
+        "arguments": {
+          "Te_C": 3,
+          "Tc_C": 39,
+          "fluid": "R134a",
+          "superheat_K": 5,
+          "subcooling_K": 5,
+          "isentropic_efficiency": 0.72,
+          "motor_efficiency": 0.9,
+          "volumetric_efficiency": 0.85,
+          "displacement_cm3_rev": 90,
+          "speed_rpm": 1000
+        }
+      },
+      {
+        "tool": "cycle",
+        "arguments": {
+          "Te_C": 3,
+          "Tc_C": 39,
+          "fluid": "R134a",
+          "superheat_K": 5,
+          "subcooling_K": 5,
+          "isentropic_efficiency": 0.62,
+          "motor_efficiency": 0.9,
+          "volumetric_efficiency": 0.85,
+          "displacement_cm3_rev": 90,
+          "speed_rpm": 1000
+        }
+      }
+    ],
+    "returns": [
+      {
+        "cooling_kW": 3.1291655541429515,
+        "power_kW": 0.727797397700697,
+        "cop": 4.299500883115008
+      },
+      {
+        "cooling_kW": 3.1291655541429515,
+        "power_kW": 0.8451840747491964,
+        "cop": 3.7023479826823684
+      }
+    ]
+  },
+  "CL2_09": {
+    "calls": [
+      {
+        "tool": "cycle",
+        "arguments": {
+          "Te_C": 7,
+          "Tc_C": 41,
+          "fluid": "R134a",
+          "superheat_K": 5,
+          "subcooling_K": 5,
+          "isentropic_efficiency": 0.72,
+          "motor_efficiency": 0.9,
+          "volumetric_efficiency": 0.85,
+          "displacement_cm3_rev": 90,
+          "speed_rpm": 1000
+        }
+      },
+      {
+        "tool": "cycle",
+        "arguments": {
+          "Te_C": 7,
+          "Tc_C": 41,
+          "fluid": "R134a",
+          "superheat_K": 5,
+          "subcooling_K": 5,
+          "isentropic_efficiency": 0.62,
+          "motor_efficiency": 0.9,
+          "volumetric_efficiency": 0.85,
+          "displacement_cm3_rev": 90,
+          "speed_rpm": 1000
+        }
+      }
+    ],
+    "returns": [
+      {
+        "cooling_kW": 3.5670496021546625,
+        "power_kW": 0.7682134681321974,
+        "cop": 4.6433052141450215
+      },
+      {
+        "cooling_kW": 3.5670496021546625,
+        "power_kW": 0.8921188662180356,
+        "cop": 3.9984017121804354
+      }
+    ]
+  },
+  "CL2_10": {
+    "calls": [
+      {
+        "tool": "cycle",
+        "arguments": {
+          "Te_C": 9,
+          "Tc_C": 44,
+          "fluid": "R134a",
+          "superheat_K": 5,
+          "subcooling_K": 5,
+          "isentropic_efficiency": 0.72,
+          "motor_efficiency": 0.9,
+          "volumetric_efficiency": 0.85,
+          "displacement_cm3_rev": 90,
+          "speed_rpm": 1000
+        }
+      },
+      {
+        "tool": "cycle",
+        "arguments": {
+          "Te_C": 9,
+          "Tc_C": 44,
+          "fluid": "R134a",
+          "superheat_K": 5,
+          "subcooling_K": 5,
+          "isentropic_efficiency": 0.62,
+          "motor_efficiency": 0.9,
+          "volumetric_efficiency": 0.85,
+          "displacement_cm3_rev": 90,
+          "speed_rpm": 1000
+        }
+      }
+    ],
+    "returns": [
+      {
+        "cooling_kW": 3.7308902337945464,
+        "power_kW": 0.8293678331099114,
+        "cop": 4.49847472357915
+      },
+      {
+        "cooling_kW": 3.7308902337945464,
+        "power_kW": 0.9631368384502196,
+        "cop": 3.8736865675264904
+      }
+    ]
+  },
+  "CL3_01": {
+    "calls": [
+      {
+        "tool": "solve_refrigeration",
+        "arguments": {
+          "inputs": {
+            "fluid": "R134a",
+            "superheat_K": 5,
+            "subcooling_K": 5,
+            "compressor_speed_rpm": 1000,
+            "compressor_displacement_cm3_rev": 90,
+            "compressor_volumetric_efficiency": 0.85,
+            "compressor_isentropic_efficiency": 0.72,
+            "compressor_motor_efficiency": 0.9,
+            "evaporator_air_C": 26,
+            "condenser_air_C": 35,
+            "evaporator_coil": {
+              "geometry": {
+                "tube_length_m": 0.45
+              }
+            },
+            "condenser_coil": {
+              "geometry": {
+                "tube_length_m": 1.1
+              }
+            }
+          },
+          "full": false
+        }
+      },
+      {
+        "tool": "solve_refrigeration",
+        "arguments": {
+          "inputs": {
+            "fluid": "R134a",
+            "superheat_K": 5,
+            "subcooling_K": 5,
+            "compressor_speed_rpm": 1000,
+            "compressor_displacement_cm3_rev": 90,
+            "compressor_volumetric_efficiency": 0.85,
+            "compressor_isentropic_efficiency": 0.72,
+            "compressor_motor_efficiency": 0.9,
+            "evaporator_air_C": 26,
+            "condenser_air_C": 35,
+            "evaporator_coil": {
+              "geometry": {
+                "tube_length_m": 0.45
+              }
+            },
+            "condenser_coil": {
+              "geometry": {
+                "tube_length_m": 0.902
+              }
+            }
+          },
+          "full": false
+        }
+      }
+    ],
+    "returns": [
+      {
+        "converged": true,
+        "energy_balance_W": -8.185452315956354e-12,
+        "cooling_kW": 4.396300931254974,
+        "power_kW": 0.9103129551511846,
+        "cop": 4.8294390477227
+      },
+      {
+        "converged": true,
+        "energy_balance_W": -1.8189894035458565e-12,
+        "cooling_kW": 4.328266749922732,
+        "power_kW": 0.961874570110469,
+        "cop": 4.499824493151577
+      }
+    ]
+  },
+  "CL3_02": {
+    "calls": [
+      {
+        "tool": "solve_refrigeration",
+        "arguments": {
+          "inputs": {
+            "fluid": "R134a",
+            "superheat_K": 5,
+            "subcooling_K": 5,
+            "compressor_speed_rpm": 1000,
+            "compressor_displacement_cm3_rev": 90,
+            "compressor_volumetric_efficiency": 0.85,
+            "compressor_isentropic_efficiency": 0.72,
+            "compressor_motor_efficiency": 0.9,
+            "evaporator_air_C": 26,
+            "condenser_air_C": 35,
+            "evaporator_coil": {
+              "geometry": {
+                "tube_length_m": 0.45
+              }
+            },
+            "condenser_coil": {
+              "geometry": {
+                "tube_length_m": 1.1
+              }
+            }
+          },
+          "full": false
+        }
+      },
+      {
+        "tool": "solve_refrigeration",
+        "arguments": {
+          "inputs": {
+            "fluid": "R134a",
+            "superheat_K": 5,
+            "subcooling_K": 5,
+            "compressor_speed_rpm": 1000,
+            "compressor_displacement_cm3_rev": 90,
+            "compressor_volumetric_efficiency": 0.85,
+            "compressor_isentropic_efficiency": 0.72,
+            "compressor_motor_efficiency": 0.9,
+            "evaporator_air_C": 26,
+            "condenser_air_C": 35,
+            "evaporator_coil": {
+              "geometry": {
+                "tube_length_m": 0.45
+              }
+            },
+            "condenser_coil": {
+              "geometry": {
+                "tube_length_m": 1.001
+              }
+            }
+          },
+          "full": false
+        }
+      }
+    ],
+    "returns": [
+      {
+        "converged": true,
+        "energy_balance_W": -8.185452315956354e-12,
+        "cooling_kW": 4.396300931254974,
+        "power_kW": 0.9103129551511846,
+        "cop": 4.8294390477227
+      },
+      {
+        "converged": true,
+        "energy_balance_W": -1.4097167877480388e-10,
+        "cooling_kW": 4.3658910862507545,
+        "power_kW": 0.9334950521846372,
+        "cop": 4.676930076954729
+      }
+    ]
+  },
+  "CL3_03": {
+    "calls": [
+      {
+        "tool": "solve_refrigeration",
+        "arguments": {
+          "inputs": {
+            "fluid": "R134a",
+            "superheat_K": 5,
+            "subcooling_K": 5,
+            "compressor_speed_rpm": 1000,
+            "compressor_displacement_cm3_rev": 90,
+            "compressor_volumetric_efficiency": 0.85,
+            "compressor_isentropic_efficiency": 0.72,
+            "compressor_motor_efficiency": 0.9,
+            "evaporator_air_C": 26,
+            "condenser_air_C": 35,
+            "evaporator_coil": {
+              "geometry": {
+                "tube_length_m": 0.45
+              }
+            },
+            "condenser_coil": {
+              "geometry": {
+                "tube_length_m": 1.1
+              }
+            }
+          },
+          "full": false
+        }
+      },
+      {
+        "tool": "solve_refrigeration",
+        "arguments": {
+          "inputs": {
+            "fluid": "R134a",
+            "superheat_K": 5,
+            "subcooling_K": 5,
+            "compressor_speed_rpm": 1000,
+            "compressor_displacement_cm3_rev": 90,
+            "compressor_volumetric_efficiency": 0.85,
+            "compressor_isentropic_efficiency": 0.72,
+            "compressor_motor_efficiency": 0.9,
+            "evaporator_air_C": 26,
+            "condenser_air_C": 35,
+            "evaporator_coil": {
+              "geometry": {
+                "tube_length_m": 0.45
+              }
+            },
+            "condenser_coil": {
+              "geometry": {
+                "tube_length_m": 1.166
+              }
+            }
+          },
+          "full": false
+        }
+      }
+    ],
+    "returns": [
+      {
+        "converged": true,
+        "energy_balance_W": -8.185452315956354e-12,
+        "cooling_kW": 4.396300931254974,
+        "power_kW": 0.9103129551511846,
+        "cop": 4.8294390477227
+      },
+      {
+        "converged": true,
+        "energy_balance_W": -9.094947017729282e-13,
+        "cooling_kW": 4.413502883298481,
+        "power_kW": 0.89710599507499,
+        "cop": 4.919711725847459
+      }
+    ]
+  },
+  "CL3_04": {
+    "calls": [
+      {
+        "tool": "solve_refrigeration",
+        "arguments": {
+          "inputs": {
+            "fluid": "R134a",
+            "superheat_K": 5,
+            "subcooling_K": 5,
+            "compressor_speed_rpm": 1000,
+            "compressor_displacement_cm3_rev": 90,
+            "compressor_volumetric_efficiency": 0.85,
+            "compressor_isentropic_efficiency": 0.72,
+            "compressor_motor_efficiency": 0.9,
+            "evaporator_air_C": 26,
+            "condenser_air_C": 35,
+            "evaporator_coil": {
+              "geometry": {
+                "tube_length_m": 0.45
+              }
+            },
+            "condenser_coil": {
+              "geometry": {
+                "tube_length_m": 1.1
+              }
+            }
+          },
+          "full": true
+        }
+      },
+      {
+        "tool": "solve_refrigeration",
+        "arguments": {
+          "inputs": {
+            "fluid": "R134a",
+            "superheat_K": 5,
+            "subcooling_K": 5,
+            "compressor_speed_rpm": 1000,
+            "compressor_displacement_cm3_rev": 90,
+            "compressor_volumetric_efficiency": 0.85,
+            "compressor_isentropic_efficiency": 0.72,
+            "compressor_motor_efficiency": 0.9,
+            "evaporator_air_C": 26,
+            "condenser_air_C": 35,
+            "evaporator_coil": {
+              "geometry": {
+                "tube_length_m": 0.45
+              }
+            },
+            "condenser_coil": {
+              "geometry": {
+                "tube_length_m": 1.254
+              }
+            }
+          },
+          "full": true
+        }
+      }
+    ],
+    "returns": [
+      {
+        "converged": true,
+        "energy_balance_W": -8.185452315956354e-12,
+        "cooling_kW": 4.396300931254974,
+        "power_kW": 0.9103129551511846,
+        "cop": 4.8294390477227
+      },
+      {
+        "converged": true,
+        "energy_balance_W": -9.094947017729282e-13,
+        "cooling_kW": 4.433418528163066,
+        "power_kW": 0.8817343224758035,
+        "cop": 5.02806618178882
+      }
+    ]
+  },
+  "CL3_05": {
+    "calls": [
+      {
+        "tool": "solve_refrigeration",
+        "arguments": {
+          "inputs": {
+            "fluid": "R134a",
+            "superheat_K": 5,
+            "subcooling_K": 5,
+            "compressor_speed_rpm": 1000,
+            "compressor_displacement_cm3_rev": 90,
+            "compressor_volumetric_efficiency": 0.85,
+            "compressor_isentropic_efficiency": 0.72,
+            "compressor_motor_efficiency": 0.9,
+            "evaporator_air_C": 26,
+            "condenser_air_C": 35,
+            "evaporator_coil": {
+              "geometry": {
+                "tube_length_m": 0.45
+              }
+            },
+            "condenser_coil": {
+              "geometry": {
+                "tube_length_m": 1.1
+              }
+            }
+          },
+          "full": false
+        }
+      },
+      {
+        "tool": "solve_refrigeration",
+        "arguments": {
+          "inputs": {
+            "fluid": "R134a",
+            "superheat_K": 5,
+            "subcooling_K": 5,
+            "compressor_speed_rpm": 1000,
+            "compressor_displacement_cm3_rev": 90,
+            "compressor_volumetric_efficiency": 0.85,
+            "compressor_isentropic_efficiency": 0.72,
+            "compressor_motor_efficiency": 0.9,
+            "evaporator_air_C": 26,
+            "condenser_air_C": 35,
+            "evaporator_coil": {
+              "geometry": {
+                "tube_length_m": 0.45
+              }
+            },
+            "condenser_coil": {
+              "geometry": {
+                "tube_length_m": 1.342
+              }
+            }
+          },
+          "full": false
+        }
+      }
+    ],
+    "returns": [
+      {
+        "converged": true,
+        "energy_balance_W": -8.185452315956354e-12,
+        "cooling_kW": 4.396300931254974,
+        "power_kW": 0.9103129551511846,
+        "cop": 4.8294390477227
+      },
+      {
+        "converged": true,
+        "energy_balance_W": 9.094947017729282e-13,
+        "cooling_kW": 4.450529255647906,
+        "power_kW": 0.8684608347349002,
+        "cop": 5.12461711299444
+      }
+    ]
+  },
+  "CL3_06": {
+    "calls": [
+      {
+        "tool": "solve_refrigeration",
+        "arguments": {
+          "inputs": {
+            "fluid": "R134a",
+            "superheat_K": 5,
+            "subcooling_K": 5,
+            "compressor_speed_rpm": 1000,
+            "compressor_displacement_cm3_rev": 90,
+            "compressor_volumetric_efficiency": 0.85,
+            "compressor_isentropic_efficiency": 0.72,
+            "compressor_motor_efficiency": 0.9,
+            "evaporator_air_C": 26,
+            "condenser_air_C": 35,
+            "evaporator_coil": {
+              "geometry": {
+                "tube_length_m": 0.45
+              }
+            },
+            "condenser_coil": {
+              "geometry": {
+                "tube_length_m": 1.1
+              }
+            }
+          },
+          "full": false
+        }
+      },
+      {
+        "tool": "solve_refrigeration",
+        "arguments": {
+          "inputs": {
+            "fluid": "R134a",
+            "superheat_K": 5,
+            "subcooling_K": 5,
+            "compressor_speed_rpm": 1000,
+            "compressor_displacement_cm3_rev": 90,
+            "compressor_volumetric_efficiency": 0.85,
+            "compressor_isentropic_efficiency": 0.72,
+            "compressor_motor_efficiency": 0.9,
+            "evaporator_air_C": 26,
+            "condenser_air_C": 35,
+            "evaporator_coil": {
+              "geometry": {
+                "tube_length_m": 0.369
+              }
+            },
+            "condenser_coil": {
+              "geometry": {
+                "tube_length_m": 1.1
+              }
+            }
+          },
+          "full": false
+        }
+      }
+    ],
+    "returns": [
+      {
+        "converged": true,
+        "energy_balance_W": -8.185452315956354e-12,
+        "cooling_kW": 4.396300931254974,
+        "power_kW": 0.9103129551511846,
+        "cop": 4.8294390477227
+      },
+      {
+        "converged": true,
+        "energy_balance_W": -8.249116945080459e-10,
+        "cooling_kW": 4.245207035158183,
+        "power_kW": 0.9071828941355085,
+        "cop": 4.679549253630507
+      }
+    ]
+  },
+  "CL3_07": {
+    "calls": [
+      {
+        "tool": "solve_refrigeration",
+        "arguments": {
+          "inputs": {
+            "fluid": "R134a",
+            "superheat_K": 5,
+            "subcooling_K": 5,
+            "compressor_speed_rpm": 1000,
+            "compressor_displacement_cm3_rev": 90,
+            "compressor_volumetric_efficiency": 0.85,
+            "compressor_isentropic_efficiency": 0.72,
+            "compressor_motor_efficiency": 0.9,
+            "evaporator_air_C": 26,
+            "condenser_air_C": 35,
+            "evaporator_coil": {
+              "geometry": {
+                "tube_length_m": 0.45
+              }
+            },
+            "condenser_coil": {
+              "geometry": {
+                "tube_length_m": 1.1
+              }
+            }
+          },
+          "full": true
+        }
+      },
+      {
+        "tool": "solve_refrigeration",
+        "arguments": {
+          "inputs": {
+            "fluid": "R134a",
+            "superheat_K": 5,
+            "subcooling_K": 5,
+            "compressor_speed_rpm": 1000,
+            "compressor_displacement_cm3_rev": 90,
+            "compressor_volumetric_efficiency": 0.85,
+            "compressor_isentropic_efficiency": 0.72,
+            "compressor_motor_efficiency": 0.9,
+            "evaporator_air_C": 26,
+            "condenser_air_C": 35,
+            "evaporator_coil": {
+              "geometry": {
+                "tube_length_m": 0.4095
+              }
+            },
+            "condenser_coil": {
+              "geometry": {
+                "tube_length_m": 1.1
+              }
+            }
+          },
+          "full": true
+        }
+      }
+    ],
+    "returns": [
+      {
+        "converged": true,
+        "energy_balance_W": -8.185452315956354e-12,
+        "cooling_kW": 4.396300931254974,
+        "power_kW": 0.9103129551511846,
+        "cop": 4.8294390477227
+      },
+      {
+        "converged": true,
+        "energy_balance_W": -1.6370904631912708e-11,
+        "cooling_kW": 4.326547010539531,
+        "power_kW": 0.9089565571113372,
+        "cop": 4.759905164543058
+      }
+    ]
+  },
+  "CL3_08": {
+    "calls": [
+      {
+        "tool": "solve_refrigeration",
+        "arguments": {
+          "inputs": {
+            "fluid": "R134a",
+            "superheat_K": 5,
+            "subcooling_K": 5,
+            "compressor_speed_rpm": 1000,
+            "compressor_displacement_cm3_rev": 90,
+            "compressor_volumetric_efficiency": 0.85,
+            "compressor_isentropic_efficiency": 0.72,
+            "compressor_motor_efficiency": 0.9,
+            "evaporator_air_C": 26,
+            "condenser_air_C": 35,
+            "evaporator_coil": {
+              "geometry": {
+                "tube_length_m": 0.45
+              }
+            },
+            "condenser_coil": {
+              "geometry": {
+                "tube_length_m": 1.1
+              }
+            }
+          },
+          "full": false
+        }
+      },
+      {
+        "tool": "solve_refrigeration",
+        "arguments": {
+          "inputs": {
+            "fluid": "R134a",
+            "superheat_K": 5,
+            "subcooling_K": 5,
+            "compressor_speed_rpm": 1000,
+            "compressor_displacement_cm3_rev": 90,
+            "compressor_volumetric_efficiency": 0.85,
+            "compressor_isentropic_efficiency": 0.72,
+            "compressor_motor_efficiency": 0.9,
+            "evaporator_air_C": 26,
+            "condenser_air_C": 35,
+            "evaporator_coil": {
+              "geometry": {
+                "tube_length_m": 0.477
+              }
+            },
+            "condenser_coil": {
+              "geometry": {
+                "tube_length_m": 1.1
+              }
+            }
+          },
+          "full": false
+        }
+      }
+    ],
+    "returns": [
+      {
+        "converged": true,
+        "energy_balance_W": -8.185452315956354e-12,
+        "cooling_kW": 4.396300931254974,
+        "power_kW": 0.9103129551511846,
+        "cop": 4.8294390477227
+      },
+      {
+        "converged": true,
+        "energy_balance_W": -1.000444171950221e-11,
+        "cooling_kW": 4.4374596457263795,
+        "power_kW": 0.9110435023992718,
+        "cop": 4.870743970008173
+      }
+    ]
+  },
+  "CL3_09": {
+    "calls": [
+      {
+        "tool": "solve_refrigeration",
+        "arguments": {
+          "inputs": {
+            "fluid": "R134a",
+            "superheat_K": 5,
+            "subcooling_K": 5,
+            "compressor_speed_rpm": 1000,
+            "compressor_displacement_cm3_rev": 90,
+            "compressor_volumetric_efficiency": 0.85,
+            "compressor_isentropic_efficiency": 0.72,
+            "compressor_motor_efficiency": 0.9,
+            "evaporator_air_C": 26,
+            "condenser_air_C": 35,
+            "evaporator_coil": {
+              "geometry": {
+                "tube_length_m": 0.45
+              }
+            },
+            "condenser_coil": {
+              "geometry": {
+                "tube_length_m": 1.1
+              }
+            }
+          },
+          "full": true
+        }
+      },
+      {
+        "tool": "solve_refrigeration",
+        "arguments": {
+          "inputs": {
+            "fluid": "R134a",
+            "superheat_K": 5,
+            "subcooling_K": 5,
+            "compressor_speed_rpm": 1000,
+            "compressor_displacement_cm3_rev": 90,
+            "compressor_volumetric_efficiency": 0.85,
+            "compressor_isentropic_efficiency": 0.72,
+            "compressor_motor_efficiency": 0.9,
+            "evaporator_air_C": 26,
+            "condenser_air_C": 35,
+            "evaporator_coil": {
+              "geometry": {
+                "tube_length_m": 0.513
+              }
+            },
+            "condenser_coil": {
+              "geometry": {
+                "tube_length_m": 1.1
+              }
+            }
+          },
+          "full": true
+        }
+      }
+    ],
+    "returns": [
+      {
+        "converged": true,
+        "energy_balance_W": -8.185452315956354e-12,
+        "cooling_kW": 4.396300931254974,
+        "power_kW": 0.9103129551511846,
+        "cop": 4.8294390477227
+      },
+      {
+        "converged": true,
+        "energy_balance_W": 9.094947017729282e-13,
+        "cooling_kW": 4.486708910956231,
+        "power_kW": 0.9118507528810438,
+        "cop": 4.920442185061778
+      }
+    ]
+  },
+  "CL3_10": {
+    "calls": [
+      {
+        "tool": "solve_refrigeration",
+        "arguments": {
+          "inputs": {
+            "fluid": "R134a",
+            "superheat_K": 5,
+            "subcooling_K": 5,
+            "compressor_speed_rpm": 1000,
+            "compressor_displacement_cm3_rev": 90,
+            "compressor_volumetric_efficiency": 0.85,
+            "compressor_isentropic_efficiency": 0.72,
+            "compressor_motor_efficiency": 0.9,
+            "evaporator_air_C": 26,
+            "condenser_air_C": 35,
+            "evaporator_coil": {
+              "geometry": {
+                "tube_length_m": 0.45
+              }
+            },
+            "condenser_coil": {
+              "geometry": {
+                "tube_length_m": 1.1
+              }
+            }
+          },
+          "full": true
+        }
+      },
+      {
+        "tool": "solve_refrigeration",
+        "arguments": {
+          "inputs": {
+            "fluid": "R134a",
+            "superheat_K": 5,
+            "subcooling_K": 5,
+            "compressor_speed_rpm": 1000,
+            "compressor_displacement_cm3_rev": 90,
+            "compressor_volumetric_efficiency": 0.85,
+            "compressor_isentropic_efficiency": 0.72,
+            "compressor_motor_efficiency": 0.9,
+            "evaporator_air_C": 26,
+            "condenser_air_C": 35,
+            "evaporator_coil": {
+              "geometry": {
+                "tube_length_m": 0.549
+              }
+            },
+            "condenser_coil": {
+              "geometry": {
+                "tube_length_m": 1.1
+              }
+            }
+          },
+          "full": true
+        }
+      }
+    ],
+    "returns": [
+      {
+        "converged": true,
+        "energy_balance_W": -8.185452315956354e-12,
+        "cooling_kW": 4.396300931254974,
+        "power_kW": 0.9103129551511846,
+        "cop": 4.8294390477227
+      },
+      {
+        "converged": true,
+        "energy_balance_W": 0.0,
+        "cooling_kW": 4.530421352590009,
+        "power_kW": 0.9125070737148453,
+        "cop": 4.964806830643537
+      }
+    ]
+  },
+  "CL4_01": {
+    "calls": [
+      {
+        "tool": "solve_refrigeration",
+        "arguments": {
+          "inputs": {
+            "fluid": "R134a",
+            "superheat_K": 5,
+            "subcooling_K": 5,
+            "compressor_speed_rpm": 1000,
+            "compressor_displacement_cm3_rev": 90,
+            "compressor_volumetric_efficiency": 0.85,
+            "compressor_isentropic_efficiency": 0.72,
+            "compressor_motor_efficiency": 0.9,
+            "evaporator_air_C": 26,
+            "condenser_air_C": 28,
+            "evaporator_coil": {
+              "geometry": {
+                "tube_length_m": 0.5238095238095238
+              }
+            },
+            "condenser_coil": {
+              "geometry": {
+                "tube_length_m": 0.7
+              }
+            }
+          },
+          "full": true
+        }
+      },
+      {
+        "tool": "solve_refrigeration",
+        "arguments": {
+          "inputs": {
+            "fluid": "R134a",
+            "superheat_K": 5,
+            "subcooling_K": 5,
+            "compressor_speed_rpm": 1000,
+            "compressor_displacement_cm3_rev": 90,
+            "compressor_volumetric_efficiency": 0.85,
+            "compressor_isentropic_efficiency": 0.72,
+            "compressor_motor_efficiency": 0.9,
+            "evaporator_air_C": 26,
+            "condenser_air_C": 28,
+            "evaporator_coil": {
+              "geometry": {
+                "tube_length_m": 0.4642857142857143
+              }
+            },
+            "condenser_coil": {
+              "geometry": {
+                "tube_length_m": 0.9
+              }
+            }
+          },
+          "full": true
+        }
+      },
+      {
+        "tool": "solve_refrigeration",
+        "arguments": {
+          "inputs": {
+            "fluid": "R134a",
+            "superheat_K": 5,
+            "subcooling_K": 5,
+            "compressor_speed_rpm": 1000,
+            "compressor_displacement_cm3_rev": 90,
+            "compressor_volumetric_efficiency": 0.85,
+            "compressor_isentropic_efficiency": 0.72,
+            "compressor_motor_efficiency": 0.9,
+            "evaporator_air_C": 26,
+            "condenser_air_C": 28,
+            "evaporator_coil": {
+              "geometry": {
+                "tube_length_m": 0.40476190476190477
+              }
+            },
+            "condenser_coil": {
+              "geometry": {
+                "tube_length_m": 1.1
+              }
+            }
+          },
+          "full": true
+        }
+      },
+      {
+        "tool": "solve_refrigeration",
+        "arguments": {
+          "inputs": {
+            "fluid": "R134a",
+            "superheat_K": 5,
+            "subcooling_K": 5,
+            "compressor_speed_rpm": 1000,
+            "compressor_displacement_cm3_rev": 90,
+            "compressor_volumetric_efficiency": 0.85,
+            "compressor_isentropic_efficiency": 0.72,
+            "compressor_motor_efficiency": 0.9,
+            "evaporator_air_C": 26,
+            "condenser_air_C": 28,
+            "evaporator_coil": {
+              "geometry": {
+                "tube_length_m": 0.34523809523809523
+              }
+            },
+            "condenser_coil": {
+              "geometry": {
+                "tube_length_m": 1.3
+              }
+            }
+          },
+          "full": true
+        }
+      },
+      {
+        "tool": "solve_refrigeration",
+        "arguments": {
+          "inputs": {
+            "fluid": "R134a",
+            "superheat_K": 5,
+            "subcooling_K": 5,
+            "compressor_speed_rpm": 1000,
+            "compressor_displacement_cm3_rev": 90,
+            "compressor_volumetric_efficiency": 0.85,
+            "compressor_isentropic_efficiency": 0.72,
+            "compressor_motor_efficiency": 0.9,
+            "evaporator_air_C": 26,
+            "condenser_air_C": 28,
+            "evaporator_coil": {
+              "geometry": {
+                "tube_length_m": 0.2857142857142857
+              }
+            },
+            "condenser_coil": {
+              "geometry": {
+                "tube_length_m": 1.5
+              }
+            }
+          },
+          "full": true
+        }
+      }
+    ],
+    "returns": [
+      {
+        "converged": true,
+        "energy_balance_W": 9.094947017729282e-13,
+        "cooling_kW": 4.53878762560179,
+        "power_kW": 0.8826295145840732,
+        "cop": 5.142347440919908
+      },
+      {
+        "converged": true,
+        "energy_balance_W": 0.0,
+        "cooling_kW": 4.565728242413807,
+        "power_kW": 0.795390171125012,
+        "cop": 5.740237191963249
+      },
+      {
+        "converged": true,
+        "energy_balance_W": -4.18367562815547e-11,
+        "cooling_kW": 4.525773024041948,
+        "power_kW": 0.7426362569144604,
+        "cop": 6.094198851596392
+      },
+      {
+        "converged": true,
+        "energy_balance_W": -1.8189894035458565e-12,
+        "cooling_kW": 4.434213441593352,
+        "power_kW": 0.7090593214978288,
+        "cop": 6.2536565096224175
+      },
+      {
+        "converged": true,
+        "energy_balance_W": -2.2528183762915432e-09,
+        "cooling_kW": 4.2895288294924,
+        "power_kW": 0.6873763666174815,
+        "cop": 6.240436881181693
+      }
+    ]
+  },
+  "CL4_02": {
+    "calls": [
+      {
+        "tool": "solve_refrigeration",
+        "arguments": {
+          "inputs": {
+            "fluid": "R134a",
+            "superheat_K": 5,
+            "subcooling_K": 5,
+            "compressor_speed_rpm": 1000,
+            "compressor_displacement_cm3_rev": 90,
+            "compressor_volumetric_efficiency": 0.85,
+            "compressor_isentropic_efficiency": 0.72,
+            "compressor_motor_efficiency": 0.9,
+            "evaporator_air_C": 26,
+            "condenser_air_C": 31,
+            "evaporator_coil": {
+              "geometry": {
+                "tube_length_m": 0.5357142857142857
+              }
+            },
+            "condenser_coil": {
+              "geometry": {
+                "tube_length_m": 0.7
+              }
+            }
+          },
+          "full": true
+        }
+      },
+      {
+        "tool": "solve_refrigeration",
+        "arguments": {
+          "inputs": {
+            "fluid": "R134a",
+            "superheat_K": 5,
+            "subcooling_K": 5,
+            "compressor_speed_rpm": 1000,
+            "compressor_displacement_cm3_rev": 90,
+            "compressor_volumetric_efficiency": 0.85,
+            "compressor_isentropic_efficiency": 0.72,
+            "compressor_motor_efficiency": 0.9,
+            "evaporator_air_C": 26,
+            "condenser_air_C": 31,
+            "evaporator_coil": {
+              "geometry": {
+                "tube_length_m": 0.4642857142857143
+              }
+            },
+            "condenser_coil": {
+              "geometry": {
+                "tube_length_m": 0.9
+              }
+            }
+          },
+          "full": true
+        }
+      },
+      {
+        "tool": "solve_refrigeration",
+        "arguments": {
+          "inputs": {
+            "fluid": "R134a",
+            "superheat_K": 5,
+            "subcooling_K": 5,
+            "compressor_speed_rpm": 1000,
+            "compressor_displacement_cm3_rev": 90,
+            "compressor_volumetric_efficiency": 0.85,
+            "compressor_isentropic_efficiency": 0.72,
+            "compressor_motor_efficiency": 0.9,
+            "evaporator_air_C": 26,
+            "condenser_air_C": 31,
+            "evaporator_coil": {
+              "geometry": {
+                "tube_length_m": 0.39285714285714285
+              }
+            },
+            "condenser_coil": {
+              "geometry": {
+                "tube_length_m": 1.1
+              }
+            }
+          },
+          "full": true
+        }
+      },
+      {
+        "tool": "solve_refrigeration",
+        "arguments": {
+          "inputs": {
+            "fluid": "R134a",
+            "superheat_K": 5,
+            "subcooling_K": 5,
+            "compressor_speed_rpm": 1000,
+            "compressor_displacement_cm3_rev": 90,
+            "compressor_volumetric_efficiency": 0.85,
+            "compressor_isentropic_efficiency": 0.72,
+            "compressor_motor_efficiency": 0.9,
+            "evaporator_air_C": 26,
+            "condenser_air_C": 31,
+            "evaporator_coil": {
+              "geometry": {
+                "tube_length_m": 0.32142857142857145
+              }
+            },
+            "condenser_coil": {
+              "geometry": {
+                "tube_length_m": 1.3
+              }
+            }
+          },
+          "full": true
+        }
+      },
+      {
+        "tool": "solve_refrigeration",
+        "arguments": {
+          "inputs": {
+            "fluid": "R134a",
+            "superheat_K": 5,
+            "subcooling_K": 5,
+            "compressor_speed_rpm": 1000,
+            "compressor_displacement_cm3_rev": 90,
+            "compressor_volumetric_efficiency": 0.85,
+            "compressor_isentropic_efficiency": 0.72,
+            "compressor_motor_efficiency": 0.9,
+            "evaporator_air_C": 26,
+            "condenser_air_C": 31,
+            "evaporator_coil": {
+              "geometry": {
+                "tube_length_m": 0.25
+              }
+            },
+            "condenser_coil": {
+              "geometry": {
+                "tube_length_m": 1.5
+              }
+            }
+          },
+          "full": true
+        }
+      }
+    ],
+    "returns": [
+      {
+        "converged": true,
+        "energy_balance_W": -1.8189894035458565e-12,
+        "cooling_kW": 4.456455008479557,
+        "power_kW": 0.9556436335118519,
+        "cop": 4.663302147582702
+      },
+      {
+        "converged": true,
+        "energy_balance_W": -9.094947017729282e-13,
+        "cooling_kW": 4.47381011296603,
+        "power_kW": 0.867950226960479,
+        "cop": 5.154454684150615
+      },
+      {
+        "converged": true,
+        "energy_balance_W": -7.639755494892597e-11,
+        "cooling_kW": 4.413390737373037,
+        "power_kW": 0.8143254114511504,
+        "cop": 5.419689322365923
+      },
+      {
+        "converged": true,
+        "energy_balance_W": -3.637978807091713e-12,
+        "cooling_kW": 4.285772576005878,
+        "power_kW": 0.779531659544411,
+        "cop": 5.497881354184708
+      },
+      {
+        "converged": true,
+        "energy_balance_W": 0.0,
+        "cooling_kW": 4.0786579580564855,
+        "power_kW": 0.7559401997981996,
+        "cop": 5.395476995594751
+      }
+    ]
+  },
+  "CL4_03": {
+    "calls": [
+      {
+        "tool": "solve_refrigeration",
+        "arguments": {
+          "inputs": {
+            "fluid": "R134a",
+            "superheat_K": 5,
+            "subcooling_K": 5,
+            "compressor_speed_rpm": 1000,
+            "compressor_displacement_cm3_rev": 90,
+            "compressor_volumetric_efficiency": 0.85,
+            "compressor_isentropic_efficiency": 0.72,
+            "compressor_motor_efficiency": 0.9,
+            "evaporator_air_C": 26,
+            "condenser_air_C": 34,
+            "evaporator_coil": {
+              "geometry": {
+                "tube_length_m": 0.5
+              }
+            },
+            "condenser_coil": {
+              "geometry": {
+                "tube_length_m": 0.7
+              }
+            }
+          }
+        }
+      },
+      {
+        "tool": "solve_refrigeration",
+        "arguments": {
+          "inputs": {
+            "fluid": "R134a",
+            "superheat_K": 5,
+            "subcooling_K": 5,
+            "compressor_speed_rpm": 1000,
+            "compressor_displacement_cm3_rev": 90,
+            "compressor_volumetric_efficiency": 0.85,
+            "compressor_isentropic_efficiency": 0.72,
+            "compressor_motor_efficiency": 0.9,
+            "evaporator_air_C": 26,
+            "condenser_air_C": 34,
+            "evaporator_coil": {
+              "geometry": {
+                "tube_length_m": 0.4642857142857143
+              }
+            },
+            "condenser_coil": {
+              "geometry": {
+                "tube_length_m": 0.9
+              }
+            }
+          }
+        }
+      },
+      {
+        "tool": "solve_refrigeration",
+        "arguments": {
+          "inputs": {
+            "fluid": "R134a",
+            "superheat_K": 5,
+            "subcooling_K": 5,
+            "compressor_speed_rpm": 1000,
+            "compressor_displacement_cm3_rev": 90,
+            "compressor_volumetric_efficiency": 0.85,
+            "compressor_isentropic_efficiency": 0.72,
+            "compressor_motor_efficiency": 0.9,
+            "evaporator_air_C": 26,
+            "condenser_air_C": 34,
+            "evaporator_coil": {
+              "geometry": {
+                "tube_length_m": 0.42857142857142855
+              }
+            },
+            "condenser_coil": {
+              "geometry": {
+                "tube_length_m": 1.1
+              }
+            }
+          }
+        }
+      },
+      {
+        "tool": "solve_refrigeration",
+        "arguments": {
+          "inputs": {
+            "fluid": "R134a",
+            "superheat_K": 5,
+            "subcooling_K": 5,
+            "compressor_speed_rpm": 1000,
+            "compressor_displacement_cm3_rev": 90,
+            "compressor_volumetric_efficiency": 0.85,
+            "compressor_isentropic_efficiency": 0.72,
+            "compressor_motor_efficiency": 0.9,
+            "evaporator_air_C": 26,
+            "condenser_air_C": 34,
+            "evaporator_coil": {
+              "geometry": {
+                "tube_length_m": 0.39285714285714285
+              }
+            },
+            "condenser_coil": {
+              "geometry": {
+                "tube_length_m": 1.3
+              }
+            }
+          }
+        }
+      },
+      {
+        "tool": "solve_refrigeration",
+        "arguments": {
+          "inputs": {
+            "fluid": "R134a",
+            "superheat_K": 5,
+            "subcooling_K": 5,
+            "compressor_speed_rpm": 1000,
+            "compressor_displacement_cm3_rev": 90,
+            "compressor_volumetric_efficiency": 0.85,
+            "compressor_isentropic_efficiency": 0.72,
+            "compressor_motor_efficiency": 0.9,
+            "evaporator_air_C": 26,
+            "condenser_air_C": 34,
+            "evaporator_coil": {
+              "geometry": {
+                "tube_length_m": 0.35714285714285715
+              }
+            },
+            "condenser_coil": {
+              "geometry": {
+                "tube_length_m": 1.5
+              }
+            }
+          }
+        }
+      }
+    ],
+    "returns": [
+      {
+        "converged": true,
+        "energy_balance_W": 0.0,
+        "cooling_kW": 4.315760223359158,
+        "power_kW": 1.0251789673152674,
+        "cop": 4.20976274480274
+      },
+      {
+        "converged": true,
+        "energy_balance_W": 9.094947017729282e-13,
+        "cooling_kW": 4.380496037364097,
+        "power_kW": 0.9395609819823311,
+        "cop": 4.6622796405635265
+      },
+      {
+        "converged": true,
+        "energy_balance_W": -1.8189894035458565e-12,
+        "cooling_kW": 4.391173457147009,
+        "power_kW": 0.886007045523588,
+        "cop": 4.956138305369835
+      },
+      {
+        "converged": true,
+        "energy_balance_W": -2.1827872842550278e-11,
+        "cooling_kW": 4.368869024913993,
+        "power_kW": 0.8500254226209395,
+        "cop": 5.139692188785567
+      },
+      {
+        "converged": true,
+        "energy_balance_W": 9.094947017729282e-13,
+        "cooling_kW": 4.321988979957005,
+        "power_kW": 0.8246535420729415,
+        "cop": 5.240975463578037
+      }
+    ]
+  },
+  "CL4_04": {
+    "calls": [
+      {
+        "tool": "solve_refrigeration",
+        "arguments": {
+          "inputs": {
+            "fluid": "R134a",
+            "superheat_K": 5,
+            "subcooling_K": 5,
+            "compressor_speed_rpm": 1000,
+            "compressor_displacement_cm3_rev": 90,
+            "compressor_volumetric_efficiency": 0.85,
+            "compressor_isentropic_efficiency": 0.72,
+            "compressor_motor_efficiency": 0.9,
+            "evaporator_air_C": 26,
+            "condenser_air_C": 37,
+            "evaporator_coil": {
+              "geometry": {
+                "tube_length_m": 0.5357142857142857
+              }
+            },
+            "condenser_coil": {
+              "geometry": {
+                "tube_length_m": 0.7
+              }
+            }
+          }
+        }
+      },
+      {
+        "tool": "solve_refrigeration",
+        "arguments": {
+          "inputs": {
+            "fluid": "R134a",
+            "superheat_K": 5,
+            "subcooling_K": 5,
+            "compressor_speed_rpm": 1000,
+            "compressor_displacement_cm3_rev": 90,
+            "compressor_volumetric_efficiency": 0.85,
+            "compressor_isentropic_efficiency": 0.72,
+            "compressor_motor_efficiency": 0.9,
+            "evaporator_air_C": 26,
+            "condenser_air_C": 37,
+            "evaporator_coil": {
+              "geometry": {
+                "tube_length_m": 0.4642857142857143
+              }
+            },
+            "condenser_coil": {
+              "geometry": {
+                "tube_length_m": 0.9
+              }
+            }
+          }
+        }
+      },
+      {
+        "tool": "solve_refrigeration",
+        "arguments": {
+          "inputs": {
+            "fluid": "R134a",
+            "superheat_K": 5,
+            "subcooling_K": 5,
+            "compressor_speed_rpm": 1000,
+            "compressor_displacement_cm3_rev": 90,
+            "compressor_volumetric_efficiency": 0.85,
+            "compressor_isentropic_efficiency": 0.72,
+            "compressor_motor_efficiency": 0.9,
+            "evaporator_air_C": 26,
+            "condenser_air_C": 37,
+            "evaporator_coil": {
+              "geometry": {
+                "tube_length_m": 0.39285714285714285
+              }
+            },
+            "condenser_coil": {
+              "geometry": {
+                "tube_length_m": 1.1
+              }
+            }
+          }
+        }
+      },
+      {
+        "tool": "solve_refrigeration",
+        "arguments": {
+          "inputs": {
+            "fluid": "R134a",
+            "superheat_K": 5,
+            "subcooling_K": 5,
+            "compressor_speed_rpm": 1000,
+            "compressor_displacement_cm3_rev": 90,
+            "compressor_volumetric_efficiency": 0.85,
+            "compressor_isentropic_efficiency": 0.72,
+            "compressor_motor_efficiency": 0.9,
+            "evaporator_air_C": 26,
+            "condenser_air_C": 37,
+            "evaporator_coil": {
+              "geometry": {
+                "tube_length_m": 0.32142857142857145
+              }
+            },
+            "condenser_coil": {
+              "geometry": {
+                "tube_length_m": 1.3
+              }
+            }
+          }
+        }
+      },
+      {
+        "tool": "solve_refrigeration",
+        "arguments": {
+          "inputs": {
+            "fluid": "R134a",
+            "superheat_K": 5,
+            "subcooling_K": 5,
+            "compressor_speed_rpm": 1000,
+            "compressor_displacement_cm3_rev": 90,
+            "compressor_volumetric_efficiency": 0.85,
+            "compressor_isentropic_efficiency": 0.72,
+            "compressor_motor_efficiency": 0.9,
+            "evaporator_air_C": 26,
+            "condenser_air_C": 37,
+            "evaporator_coil": {
+              "geometry": {
+                "tube_length_m": 0.25
+              }
+            },
+            "condenser_coil": {
+              "geometry": {
+                "tube_length_m": 1.5
+              }
+            }
+          }
+        }
+      }
+    ],
+    "returns": [
+      {
+        "converged": true,
+        "energy_balance_W": -9.094947017729282e-13,
+        "cooling_kW": 4.257195599242494,
+        "power_kW": 1.097811536018836,
+        "cop": 3.877892934775509
+      },
+      {
+        "converged": true,
+        "energy_balance_W": -9.094947017729282e-13,
+        "cooling_kW": 4.285477721774646,
+        "power_kW": 1.0102368334285705,
+        "cop": 4.24205253656261
+      },
+      {
+        "converged": true,
+        "energy_balance_W": -3.710738383233547e-10,
+        "cooling_kW": 4.2344484582001645,
+        "power_kW": 0.9547254217377498,
+        "cop": 4.435252651482564
+      },
+      {
+        "converged": true,
+        "energy_balance_W": -1.8189894035458565e-12,
+        "cooling_kW": 4.115756689808759,
+        "power_kW": 0.9163689295124418,
+        "cop": 4.491375206270432
+      },
+      {
+        "converged": true,
+        "energy_balance_W": 0.0,
+        "cooling_kW": 3.9185159311402025,
+        "power_kW": 0.8872403941229889,
+        "cop": 4.416521110959494
+      }
+    ]
+  },
+  "CL4_05": {
+    "calls": [
+      {
+        "tool": "solve_refrigeration",
+        "arguments": {
+          "inputs": {
+            "fluid": "R134a",
+            "superheat_K": 5,
+            "subcooling_K": 5,
+            "compressor_speed_rpm": 1000,
+            "compressor_displacement_cm3_rev": 90,
+            "compressor_volumetric_efficiency": 0.85,
+            "compressor_isentropic_efficiency": 0.72,
+            "compressor_motor_efficiency": 0.9,
+            "evaporator_air_C": 26,
+            "condenser_air_C": 40,
+            "evaporator_coil": {
+              "geometry": {
+                "tube_length_m": 0.5357142857142857
+              }
+            },
+            "condenser_coil": {
+              "geometry": {
+                "tube_length_m": 0.7
+              }
+            }
+          }
+        }
+      },
+      {
+        "tool": "solve_refrigeration",
+        "arguments": {
+          "inputs": {
+            "fluid": "R134a",
+            "superheat_K": 5,
+            "subcooling_K": 5,
+            "compressor_speed_rpm": 1000,
+            "compressor_displacement_cm3_rev": 90,
+            "compressor_volumetric_efficiency": 0.85,
+            "compressor_isentropic_efficiency": 0.72,
+            "compressor_motor_efficiency": 0.9,
+            "evaporator_air_C": 26,
+            "condenser_air_C": 40,
+            "evaporator_coil": {
+              "geometry": {
+                "tube_length_m": 0.4642857142857143
+              }
+            },
+            "condenser_coil": {
+              "geometry": {
+                "tube_length_m": 0.9
+              }
+            }
+          }
+        }
+      },
+      {
+        "tool": "solve_refrigeration",
+        "arguments": {
+          "inputs": {
+            "fluid": "R134a",
+            "superheat_K": 5,
+            "subcooling_K": 5,
+            "compressor_speed_rpm": 1000,
+            "compressor_displacement_cm3_rev": 90,
+            "compressor_volumetric_efficiency": 0.85,
+            "compressor_isentropic_efficiency": 0.72,
+            "compressor_motor_efficiency": 0.9,
+            "evaporator_air_C": 26,
+            "condenser_air_C": 40,
+            "evaporator_coil": {
+              "geometry": {
+                "tube_length_m": 0.39285714285714285
+              }
+            },
+            "condenser_coil": {
+              "geometry": {
+                "tube_length_m": 1.1
+              }
+            }
+          }
+        }
+      },
+      {
+        "tool": "solve_refrigeration",
+        "arguments": {
+          "inputs": {
+            "fluid": "R134a",
+            "superheat_K": 5,
+            "subcooling_K": 5,
+            "compressor_speed_rpm": 1000,
+            "compressor_displacement_cm3_rev": 90,
+            "compressor_volumetric_efficiency": 0.85,
+            "compressor_isentropic_efficiency": 0.72,
+            "compressor_motor_efficiency": 0.9,
+            "evaporator_air_C": 26,
+            "condenser_air_C": 40,
+            "evaporator_coil": {
+              "geometry": {
+                "tube_length_m": 0.32142857142857145
+              }
+            },
+            "condenser_coil": {
+              "geometry": {
+                "tube_length_m": 1.3
+              }
+            }
+          }
+        }
+      },
+      {
+        "tool": "solve_refrigeration",
+        "arguments": {
+          "inputs": {
+            "fluid": "R134a",
+            "superheat_K": 5,
+            "subcooling_K": 5,
+            "compressor_speed_rpm": 1000,
+            "compressor_displacement_cm3_rev": 90,
+            "compressor_volumetric_efficiency": 0.85,
+            "compressor_isentropic_efficiency": 0.72,
+            "compressor_motor_efficiency": 0.9,
+            "evaporator_air_C": 26,
+            "condenser_air_C": 40,
+            "evaporator_coil": {
+              "geometry": {
+                "tube_length_m": 0.25
+              }
+            },
+            "condenser_coil": {
+              "geometry": {
+                "tube_length_m": 1.5
+              }
+            }
+          }
+        }
+      }
+    ],
+    "returns": [
+      {
+        "converged": true,
+        "energy_balance_W": 0.0,
+        "cooling_kW": 4.154403502732786,
+        "power_kW": 1.1673112029997041,
+        "cop": 3.5589511109436676
+      },
+      {
+        "converged": true,
+        "energy_balance_W": -1.8189894035458565e-12,
+        "cooling_kW": 4.188489453392747,
+        "power_kW": 1.0800104522931926,
+        "cop": 3.8781934420165123
+      },
+      {
+        "converged": true,
+        "energy_balance_W": -6.568370736204088e-09,
+        "cooling_kW": 4.142748684419946,
+        "power_kW": 1.02373220413574,
+        "cop": 4.0467113056361805
+      },
+      {
+        "converged": true,
+        "energy_balance_W": 9.094947017729282e-13,
+        "cooling_kW": 4.029305864581088,
+        "power_kW": 0.9837342769872057,
+        "cop": 4.095929113013405
+      },
+      {
+        "converged": true,
+        "energy_balance_W": -8.927599992603064e-09,
+        "cooling_kW": 3.837701382586463,
+        "power_kW": 0.9519671355098758,
+        "cop": 4.03133809922018
+      }
+    ]
+  },
+  "CL4_06": {
+    "calls": [
+      {
+        "tool": "solve_refrigeration",
+        "arguments": {
+          "inputs": {
+            "fluid": "R134a",
+            "superheat_K": 5,
+            "subcooling_K": 5,
+            "compressor_speed_rpm": 1000,
+            "compressor_displacement_cm3_rev": 90,
+            "compressor_volumetric_efficiency": 0.85,
+            "compressor_isentropic_efficiency": 0.72,
+            "compressor_motor_efficiency": 0.9,
+            "evaporator_air_C": 26,
+            "condenser_air_C": 28,
+            "evaporator_coil": {
+              "geometry": {
+                "tube_length_m": 0.6071428571428571
+              }
+            },
+            "condenser_coil": {
+              "geometry": {
+                "tube_length_m": 0.9
+              }
+            }
+          }
+        }
+      },
+      {
+        "tool": "solve_refrigeration",
+        "arguments": {
+          "inputs": {
+            "fluid": "R134a",
+            "superheat_K": 5,
+            "subcooling_K": 5,
+            "compressor_speed_rpm": 1000,
+            "compressor_displacement_cm3_rev": 90,
+            "compressor_volumetric_efficiency": 0.85,
+            "compressor_isentropic_efficiency": 0.72,
+            "compressor_motor_efficiency": 0.9,
+            "evaporator_air_C": 26,
+            "condenser_air_C": 28,
+            "evaporator_coil": {
+              "geometry": {
+                "tube_length_m": 0.5357142857142857
+              }
+            },
+            "condenser_coil": {
+              "geometry": {
+                "tube_length_m": 1.1
+              }
+            }
+          }
+        }
+      },
+      {
+        "tool": "solve_refrigeration",
+        "arguments": {
+          "inputs": {
+            "fluid": "R134a",
+            "superheat_K": 5,
+            "subcooling_K": 5,
+            "compressor_speed_rpm": 1000,
+            "compressor_displacement_cm3_rev": 90,
+            "compressor_volumetric_efficiency": 0.85,
+            "compressor_isentropic_efficiency": 0.72,
+            "compressor_motor_efficiency": 0.9,
+            "evaporator_air_C": 26,
+            "condenser_air_C": 28,
+            "evaporator_coil": {
+              "geometry": {
+                "tube_length_m": 0.4642857142857143
+              }
+            },
+            "condenser_coil": {
+              "geometry": {
+                "tube_length_m": 1.3
+              }
+            }
+          }
+        }
+      },
+      {
+        "tool": "solve_refrigeration",
+        "arguments": {
+          "inputs": {
+            "fluid": "R134a",
+            "superheat_K": 5,
+            "subcooling_K": 5,
+            "compressor_speed_rpm": 1000,
+            "compressor_displacement_cm3_rev": 90,
+            "compressor_volumetric_efficiency": 0.85,
+            "compressor_isentropic_efficiency": 0.72,
+            "compressor_motor_efficiency": 0.9,
+            "evaporator_air_C": 26,
+            "condenser_air_C": 28,
+            "evaporator_coil": {
+              "geometry": {
+                "tube_length_m": 0.39285714285714285
+              }
+            },
+            "condenser_coil": {
+              "geometry": {
+                "tube_length_m": 1.5
+              }
+            }
+          }
+        }
+      },
+      {
+        "tool": "solve_refrigeration",
+        "arguments": {
+          "inputs": {
+            "fluid": "R134a",
+            "superheat_K": 5,
+            "subcooling_K": 5,
+            "compressor_speed_rpm": 1000,
+            "compressor_displacement_cm3_rev": 90,
+            "compressor_volumetric_efficiency": 0.85,
+            "compressor_isentropic_efficiency": 0.72,
+            "compressor_motor_efficiency": 0.9,
+            "evaporator_air_C": 26,
+            "condenser_air_C": 28,
+            "evaporator_coil": {
+              "geometry": {
+                "tube_length_m": 0.32142857142857145
+              }
+            },
+            "condenser_coil": {
+              "geometry": {
+                "tube_length_m": 1.7
+              }
+            }
+          }
+        }
+      }
+    ],
+    "returns": [
+      {
+        "converged": true,
+        "energy_balance_W": -9.094947017729282e-13,
+        "cooling_kW": 4.746010532097845,
+        "power_kW": 0.795262226903473,
+        "cop": 5.967856100216745
+      },
+      {
+        "converged": true,
+        "energy_balance_W": 9.094947017729282e-13,
+        "cooling_kW": 4.73555799420044,
+        "power_kW": 0.7400924123291871,
+        "cop": 6.398603627480648
+      },
+      {
+        "converged": true,
+        "energy_balance_W": 9.094947017729282e-13,
+        "cooling_kW": 4.678094458486604,
+        "power_kW": 0.7046388436612981,
+        "cop": 6.638995991448982
+      },
+      {
+        "converged": true,
+        "energy_balance_W": -5.147740012034774e-10,
+        "cooling_kW": 4.576267777503495,
+        "power_kW": 0.6815554290410323,
+        "cop": 6.7144469583969615
+      },
+      {
+        "converged": true,
+        "energy_balance_W": -1.000444171950221e-11,
+        "cooling_kW": 4.422303633097658,
+        "power_kW": 0.66698164954946,
+        "cop": 6.630322792366003
+      }
+    ]
+  },
+  "CL4_07": {
+    "calls": [
+      {
+        "tool": "solve_refrigeration",
+        "arguments": {
+          "inputs": {
+            "fluid": "R134a",
+            "superheat_K": 5,
+            "subcooling_K": 5,
+            "compressor_speed_rpm": 1000,
+            "compressor_displacement_cm3_rev": 90,
+            "compressor_volumetric_efficiency": 0.85,
+            "compressor_isentropic_efficiency": 0.72,
+            "compressor_motor_efficiency": 0.9,
+            "evaporator_air_C": 26,
+            "condenser_air_C": 31,
+            "evaporator_coil": {
+              "geometry": {
+                "tube_length_m": 0.6190476190476191
+              }
+            },
+            "condenser_coil": {
+              "geometry": {
+                "tube_length_m": 0.9
+              }
+            }
+          },
+          "full": true
+        }
+      },
+      {
+        "tool": "solve_refrigeration",
+        "arguments": {
+          "inputs": {
+            "fluid": "R134a",
+            "superheat_K": 5,
+            "subcooling_K": 5,
+            "compressor_speed_rpm": 1000,
+            "compressor_displacement_cm3_rev": 90,
+            "compressor_volumetric_efficiency": 0.85,
+            "compressor_isentropic_efficiency": 0.72,
+            "compressor_motor_efficiency": 0.9,
+            "evaporator_air_C": 26,
+            "condenser_air_C": 31,
+            "evaporator_coil": {
+              "geometry": {
+                "tube_length_m": 0.5476190476190477
+              }
+            },
+            "condenser_coil": {
+              "geometry": {
+                "tube_length_m": 1.1
+              }
+            }
+          },
+          "full": true
+        }
+      },
+      {
+        "tool": "solve_refrigeration",
+        "arguments": {
+          "inputs": {
+            "fluid": "R134a",
+            "superheat_K": 5,
+            "subcooling_K": 5,
+            "compressor_speed_rpm": 1000,
+            "compressor_displacement_cm3_rev": 90,
+            "compressor_volumetric_efficiency": 0.85,
+            "compressor_isentropic_efficiency": 0.72,
+            "compressor_motor_efficiency": 0.9,
+            "evaporator_air_C": 26,
+            "condenser_air_C": 31,
+            "evaporator_coil": {
+              "geometry": {
+                "tube_length_m": 0.47619047619047616
+              }
+            },
+            "condenser_coil": {
+              "geometry": {
+                "tube_length_m": 1.3
+              }
+            }
+          },
+          "full": true
+        }
+      },
+      {
+        "tool": "solve_refrigeration",
+        "arguments": {
+          "inputs": {
+            "fluid": "R134a",
+            "superheat_K": 5,
+            "subcooling_K": 5,
+            "compressor_speed_rpm": 1000,
+            "compressor_displacement_cm3_rev": 90,
+            "compressor_volumetric_efficiency": 0.85,
+            "compressor_isentropic_efficiency": 0.72,
+            "compressor_motor_efficiency": 0.9,
+            "evaporator_air_C": 26,
+            "condenser_air_C": 31,
+            "evaporator_coil": {
+              "geometry": {
+                "tube_length_m": 0.40476190476190477
+              }
+            },
+            "condenser_coil": {
+              "geometry": {
+                "tube_length_m": 1.5
+              }
+            }
+          },
+          "full": true
+        }
+      },
+      {
+        "tool": "solve_refrigeration",
+        "arguments": {
+          "inputs": {
+            "fluid": "R134a",
+            "superheat_K": 5,
+            "subcooling_K": 5,
+            "compressor_speed_rpm": 1000,
+            "compressor_displacement_cm3_rev": 90,
+            "compressor_volumetric_efficiency": 0.85,
+            "compressor_isentropic_efficiency": 0.72,
+            "compressor_motor_efficiency": 0.9,
+            "evaporator_air_C": 26,
+            "condenser_air_C": 31,
+            "evaporator_coil": {
+              "geometry": {
+                "tube_length_m": 0.3333333333333333
+              }
+            },
+            "condenser_coil": {
+              "geometry": {
+                "tube_length_m": 1.7
+              }
+            }
+          },
+          "full": true
+        }
+      }
+    ],
+    "returns": [
+      {
+        "converged": true,
+        "energy_balance_W": 9.094947017729282e-13,
+        "cooling_kW": 4.6601570905304595,
+        "power_kW": 0.8701888818536055,
+        "cop": 5.355339728776783
+      },
+      {
+        "converged": true,
+        "energy_balance_W": 0.0,
+        "cooling_kW": 4.656528752070751,
+        "power_kW": 0.814490088919953,
+        "cop": 5.717109164883146
+      },
+      {
+        "converged": true,
+        "energy_balance_W": 9.094947017729282e-13,
+        "cooling_kW": 4.606291987664559,
+        "power_kW": 0.7779676234998409,
+        "cop": 5.920930188511245
+      },
+      {
+        "converged": true,
+        "energy_balance_W": -9.094947017729282e-12,
+        "cooling_kW": 4.513030093590408,
+        "power_kW": 0.7533095577656366,
+        "cop": 5.990936988741174
+      },
+      {
+        "converged": true,
+        "energy_balance_W": 0.0,
+        "cooling_kW": 4.3705773217820925,
+        "power_kW": 0.7365594022136366,
+        "cop": 5.933774395719982
+      }
+    ]
+  },
+  "CL4_08": {
+    "calls": [
+      {
+        "tool": "solve_refrigeration",
+        "arguments": {
+          "inputs": {
+            "fluid": "R134a",
+            "superheat_K": 5,
+            "subcooling_K": 5,
+            "compressor_speed_rpm": 1000,
+            "compressor_displacement_cm3_rev": 90,
+            "compressor_volumetric_efficiency": 0.85,
+            "compressor_isentropic_efficiency": 0.72,
+            "compressor_motor_efficiency": 0.9,
+            "evaporator_air_C": 26,
+            "condenser_air_C": 34,
+            "evaporator_coil": {
+              "geometry": {
+                "tube_length_m": 0.6785714285714286
+              }
+            },
+            "condenser_coil": {
+              "geometry": {
+                "tube_length_m": 0.9
+              }
+            }
+          }
+        }
+      },
+      {
+        "tool": "solve_refrigeration",
+        "arguments": {
+          "inputs": {
+            "fluid": "R134a",
+            "superheat_K": 5,
+            "subcooling_K": 5,
+            "compressor_speed_rpm": 1000,
+            "compressor_displacement_cm3_rev": 90,
+            "compressor_volumetric_efficiency": 0.85,
+            "compressor_isentropic_efficiency": 0.72,
+            "compressor_motor_efficiency": 0.9,
+            "evaporator_air_C": 26,
+            "condenser_air_C": 34,
+            "evaporator_coil": {
+              "geometry": {
+                "tube_length_m": 0.5357142857142857
+              }
+            },
+            "condenser_coil": {
+              "geometry": {
+                "tube_length_m": 1.1
+              }
+            }
+          }
+        }
+      },
+      {
+        "tool": "solve_refrigeration",
+        "arguments": {
+          "inputs": {
+            "fluid": "R134a",
+            "superheat_K": 5,
+            "subcooling_K": 5,
+            "compressor_speed_rpm": 1000,
+            "compressor_displacement_cm3_rev": 90,
+            "compressor_volumetric_efficiency": 0.85,
+            "compressor_isentropic_efficiency": 0.72,
+            "compressor_motor_efficiency": 0.9,
+            "evaporator_air_C": 26,
+            "condenser_air_C": 34,
+            "evaporator_coil": {
+              "geometry": {
+                "tube_length_m": 0.39285714285714285
+              }
+            },
+            "condenser_coil": {
+              "geometry": {
+                "tube_length_m": 1.3
+              }
+            }
+          }
+        }
+      },
+      {
+        "tool": "solve_refrigeration",
+        "arguments": {
+          "inputs": {
+            "fluid": "R134a",
+            "superheat_K": 5,
+            "subcooling_K": 5,
+            "compressor_speed_rpm": 1000,
+            "compressor_displacement_cm3_rev": 90,
+            "compressor_volumetric_efficiency": 0.85,
+            "compressor_isentropic_efficiency": 0.72,
+            "compressor_motor_efficiency": 0.9,
+            "evaporator_air_C": 26,
+            "condenser_air_C": 34,
+            "evaporator_coil": {
+              "geometry": {
+                "tube_length_m": 0.25
+              }
+            },
+            "condenser_coil": {
+              "geometry": {
+                "tube_length_m": 1.5
+              }
+            }
+          }
+        }
+      },
+      {
+        "tool": "solve_refrigeration",
+        "arguments": {
+          "inputs": {
+            "fluid": "R134a",
+            "superheat_K": 5,
+            "subcooling_K": 5,
+            "compressor_speed_rpm": 1000,
+            "compressor_displacement_cm3_rev": 90,
+            "compressor_volumetric_efficiency": 0.85,
+            "compressor_isentropic_efficiency": 0.72,
+            "compressor_motor_efficiency": 0.9,
+            "evaporator_air_C": 26,
+            "condenser_air_C": 34,
+            "evaporator_coil": {
+              "geometry": {
+                "tube_length_m": 0.10714285714285714
+              }
+            },
+            "condenser_coil": {
+              "geometry": {
+                "tube_length_m": 1.7
+              }
+            }
+          }
+        }
+      }
+    ],
+    "returns": [
+      {
+        "converged": true,
+        "energy_balance_W": -9.094947017729282e-13,
+        "cooling_kW": 4.610033915063669,
+        "power_kW": 0.9451715653875589,
+        "cop": 4.877457261606645
+      },
+      {
+        "converged": true,
+        "energy_balance_W": 0.0,
+        "cooling_kW": 4.54694257061295,
+        "power_kW": 0.8879981567066915,
+        "cop": 5.120441451676143
+      },
+      {
+        "converged": true,
+        "energy_balance_W": -2.1827872842550278e-11,
+        "cooling_kW": 4.368869024913993,
+        "power_kW": 0.8500254226209395,
+        "cop": 5.139692188785567
+      },
+      {
+        "converged": true,
+        "energy_balance_W": 9.094947017729282e-13,
+        "cooling_kW": 3.9987241307464814,
+        "power_kW": 0.8219195267033613,
+        "cop": 4.865104187005962
+      },
+      {
+        "converged": true,
+        "energy_balance_W": -8.594724931754172e-11,
+        "cooling_kW": 3.114876633240501,
+        "power_kW": 0.7808965596767132,
+        "cop": 3.988846659191382
+      }
+    ]
+  },
+  "CL4_09": {
+    "calls": [
+      {
+        "tool": "solve_refrigeration",
+        "arguments": {
+          "inputs": {
+            "fluid": "R134a",
+            "superheat_K": 5,
+            "subcooling_K": 5,
+            "compressor_speed_rpm": 1000,
+            "compressor_displacement_cm3_rev": 90,
+            "compressor_volumetric_efficiency": 0.85,
+            "compressor_isentropic_efficiency": 0.72,
+            "compressor_motor_efficiency": 0.9,
+            "evaporator_air_C": 26,
+            "condenser_air_C": 37,
+            "evaporator_coil": {
+              "geometry": {
+                "tube_length_m": 0.6071428571428571
+              }
+            },
+            "condenser_coil": {
+              "geometry": {
+                "tube_length_m": 0.9
+              }
+            }
+          },
+          "full": true
+        }
+      },
+      {
+        "tool": "solve_refrigeration",
+        "arguments": {
+          "inputs": {
+            "fluid": "R134a",
+            "superheat_K": 5,
+            "subcooling_K": 5,
+            "compressor_speed_rpm": 1000,
+            "compressor_displacement_cm3_rev": 90,
+            "compressor_volumetric_efficiency": 0.85,
+            "compressor_isentropic_efficiency": 0.72,
+            "compressor_motor_efficiency": 0.9,
+            "evaporator_air_C": 26,
+            "condenser_air_C": 37,
+            "evaporator_coil": {
+              "geometry": {
+                "tube_length_m": 0.5357142857142857
+              }
+            },
+            "condenser_coil": {
+              "geometry": {
+                "tube_length_m": 1.1
+              }
+            }
+          },
+          "full": true
+        }
+      },
+      {
+        "tool": "solve_refrigeration",
+        "arguments": {
+          "inputs": {
+            "fluid": "R134a",
+            "superheat_K": 5,
+            "subcooling_K": 5,
+            "compressor_speed_rpm": 1000,
+            "compressor_displacement_cm3_rev": 90,
+            "compressor_volumetric_efficiency": 0.85,
+            "compressor_isentropic_efficiency": 0.72,
+            "compressor_motor_efficiency": 0.9,
+            "evaporator_air_C": 26,
+            "condenser_air_C": 37,
+            "evaporator_coil": {
+              "geometry": {
+                "tube_length_m": 0.4642857142857143
+              }
+            },
+            "condenser_coil": {
+              "geometry": {
+                "tube_length_m": 1.3
+              }
+            }
+          },
+          "full": true
+        }
+      },
+      {
+        "tool": "solve_refrigeration",
+        "arguments": {
+          "inputs": {
+            "fluid": "R134a",
+            "superheat_K": 5,
+            "subcooling_K": 5,
+            "compressor_speed_rpm": 1000,
+            "compressor_displacement_cm3_rev": 90,
+            "compressor_volumetric_efficiency": 0.85,
+            "compressor_isentropic_efficiency": 0.72,
+            "compressor_motor_efficiency": 0.9,
+            "evaporator_air_C": 26,
+            "condenser_air_C": 37,
+            "evaporator_coil": {
+              "geometry": {
+                "tube_length_m": 0.39285714285714285
+              }
+            },
+            "condenser_coil": {
+              "geometry": {
+                "tube_length_m": 1.5
+              }
+            }
+          },
+          "full": true
+        }
+      },
+      {
+        "tool": "solve_refrigeration",
+        "arguments": {
+          "inputs": {
+            "fluid": "R134a",
+            "superheat_K": 5,
+            "subcooling_K": 5,
+            "compressor_speed_rpm": 1000,
+            "compressor_displacement_cm3_rev": 90,
+            "compressor_volumetric_efficiency": 0.85,
+            "compressor_isentropic_efficiency": 0.72,
+            "compressor_motor_efficiency": 0.9,
+            "evaporator_air_C": 26,
+            "condenser_air_C": 37,
+            "evaporator_coil": {
+              "geometry": {
+                "tube_length_m": 0.32142857142857145
+              }
+            },
+            "condenser_coil": {
+              "geometry": {
+                "tube_length_m": 1.7
+              }
+            }
+          },
+          "full": true
+        }
+      }
+    ],
+    "returns": [
+      {
+        "converged": true,
+        "energy_balance_W": 9.094947017729282e-13,
+        "cooling_kW": 4.448716171514421,
+        "power_kW": 1.0165591623002166,
+        "cop": 4.376249151547756
+      },
+      {
+        "converged": true,
+        "energy_balance_W": -1.8189894035458565e-12,
+        "cooling_kW": 4.450111154816142,
+        "power_kW": 0.9605357861838966,
+        "cop": 4.6329467562015
+      },
+      {
+        "converged": true,
+        "energy_balance_W": 9.094947017729282e-13,
+        "cooling_kW": 4.403276335793946,
+        "power_kW": 0.9224879956531267,
+        "cop": 4.773261393690443
+      },
+      {
+        "converged": true,
+        "energy_balance_W": 7.275957614183426e-12,
+        "cooling_kW": 4.311674803210651,
+        "power_kW": 0.8952207402967481,
+        "cop": 4.816325861464532
+      },
+      {
+        "converged": true,
+        "energy_balance_W": 0.0,
+        "cooling_kW": 4.168630368066181,
+        "power_kW": 0.8745666157943195,
+        "cop": 4.766509826447067
+      }
+    ]
+  },
+  "CL4_10": {
+    "calls": [
+      {
+        "tool": "solve_refrigeration",
+        "arguments": {
+          "inputs": {
+            "fluid": "R134a",
+            "superheat_K": 5,
+            "subcooling_K": 5,
+            "compressor_speed_rpm": 1000,
+            "compressor_displacement_cm3_rev": 90,
+            "compressor_volumetric_efficiency": 0.85,
+            "compressor_isentropic_efficiency": 0.72,
+            "compressor_motor_efficiency": 0.9,
+            "evaporator_air_C": 26,
+            "condenser_air_C": 40,
+            "evaporator_coil": {
+              "geometry": {
+                "tube_length_m": 0.6071428571428571
+              }
+            },
+            "condenser_coil": {
+              "geometry": {
+                "tube_length_m": 0.9
+              }
+            }
+          },
+          "full": true
+        }
+      },
+      {
+        "tool": "solve_refrigeration",
+        "arguments": {
+          "inputs": {
+            "fluid": "R134a",
+            "superheat_K": 5,
+            "subcooling_K": 5,
+            "compressor_speed_rpm": 1000,
+            "compressor_displacement_cm3_rev": 90,
+            "compressor_volumetric_efficiency": 0.85,
+            "compressor_isentropic_efficiency": 0.72,
+            "compressor_motor_efficiency": 0.9,
+            "evaporator_air_C": 26,
+            "condenser_air_C": 40,
+            "evaporator_coil": {
+              "geometry": {
+                "tube_length_m": 0.5357142857142857
+              }
+            },
+            "condenser_coil": {
+              "geometry": {
+                "tube_length_m": 1.1
+              }
+            }
+          },
+          "full": true
+        }
+      },
+      {
+        "tool": "solve_refrigeration",
+        "arguments": {
+          "inputs": {
+            "fluid": "R134a",
+            "superheat_K": 5,
+            "subcooling_K": 5,
+            "compressor_speed_rpm": 1000,
+            "compressor_displacement_cm3_rev": 90,
+            "compressor_volumetric_efficiency": 0.85,
+            "compressor_isentropic_efficiency": 0.72,
+            "compressor_motor_efficiency": 0.9,
+            "evaporator_air_C": 26,
+            "condenser_air_C": 40,
+            "evaporator_coil": {
+              "geometry": {
+                "tube_length_m": 0.4642857142857143
+              }
+            },
+            "condenser_coil": {
+              "geometry": {
+                "tube_length_m": 1.3
+              }
+            }
+          },
+          "full": true
+        }
+      },
+      {
+        "tool": "solve_refrigeration",
+        "arguments": {
+          "inputs": {
+            "fluid": "R134a",
+            "superheat_K": 5,
+            "subcooling_K": 5,
+            "compressor_speed_rpm": 1000,
+            "compressor_displacement_cm3_rev": 90,
+            "compressor_volumetric_efficiency": 0.85,
+            "compressor_isentropic_efficiency": 0.72,
+            "compressor_motor_efficiency": 0.9,
+            "evaporator_air_C": 26,
+            "condenser_air_C": 40,
+            "evaporator_coil": {
+              "geometry": {
+                "tube_length_m": 0.39285714285714285
+              }
+            },
+            "condenser_coil": {
+              "geometry": {
+                "tube_length_m": 1.5
+              }
+            }
+          },
+          "full": true
+        }
+      },
+      {
+        "tool": "solve_refrigeration",
+        "arguments": {
+          "inputs": {
+            "fluid": "R134a",
+            "superheat_K": 5,
+            "subcooling_K": 5,
+            "compressor_speed_rpm": 1000,
+            "compressor_displacement_cm3_rev": 90,
+            "compressor_volumetric_efficiency": 0.85,
+            "compressor_isentropic_efficiency": 0.72,
+            "compressor_motor_efficiency": 0.9,
+            "evaporator_air_C": 26,
+            "condenser_air_C": 40,
+            "evaporator_coil": {
+              "geometry": {
+                "tube_length_m": 0.32142857142857145
+              }
+            },
+            "condenser_coil": {
+              "geometry": {
+                "tube_length_m": 1.7
+              }
+            }
+          },
+          "full": true
+        }
+      }
+    ],
+    "returns": [
+      {
+        "converged": true,
+        "energy_balance_W": 0.0,
+        "cooling_kW": 4.345447636180769,
+        "power_kW": 1.0882465534124444,
+        "cop": 3.99307273021415
+      },
+      {
+        "converged": true,
+        "energy_balance_W": 0.0,
+        "cooling_kW": 4.351222873326501,
+        "power_kW": 1.0321564504682077,
+        "cop": 4.215662142452044
+      },
+      {
+        "converged": true,
+        "energy_balance_W": -9.094947017729282e-13,
+        "cooling_kW": 4.308637338124128,
+        "power_kW": 0.9934077432783859,
+        "cop": 4.337229468239312
+      },
+      {
+        "converged": true,
+        "energy_balance_W": 6.366462912410498e-12,
+        "cooling_kW": 4.221353996469743,
+        "power_kW": 0.9648863110470081,
+        "cop": 4.374975526276364
+      },
+      {
+        "converged": true,
+        "energy_balance_W": 0.0,
+        "cooling_kW": 4.082896806425189,
+        "power_kW": 0.9423374562736342,
+        "cop": 4.33273322549497
+      }
+    ]
+  }
+}

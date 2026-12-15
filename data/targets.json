@@ -1,0 +1,2142 @@
+{
+  "L1_01": {
+    "level": 1,
+    "task": "Rate the cycle at evaporating and condensing saturation temperatures of -8 and 32 C, respectively.",
+    "points": [
+      {
+        "fluid": "R134a",
+        "Te_C": -8,
+        "Tc_C": 32,
+        "superheat_K": 5,
+        "subcooling_K": 5,
+        "isentropic_efficiency": 0.72,
+        "motor_efficiency": 0.9,
+        "volumetric_efficiency": 0.85,
+        "displacement_cm3_rev": 90,
+        "speed_rpm": 1000
+      }
+    ]
+  },
+  "L1_02": {
+    "level": 1,
+    "task": "Rate the cycle at evaporating and condensing saturation temperatures of -3 and 40 C, respectively.",
+    "points": [
+      {
+        "fluid": "R134a",
+        "Te_C": -3,
+        "Tc_C": 40,
+        "superheat_K": 5,
+        "subcooling_K": 5,
+        "isentropic_efficiency": 0.72,
+        "motor_efficiency": 0.9,
+        "volumetric_efficiency": 0.85,
+        "displacement_cm3_rev": 90,
+        "speed_rpm": 1000
+      }
+    ]
+  },
+  "L1_03": {
+    "level": 1,
+    "task": "Rate the cycle at evaporating and condensing saturation temperatures of 2 and 35 C, respectively.",
+    "points": [
+      {
+        "fluid": "R134a",
+        "Te_C": 2,
+        "Tc_C": 35,
+        "superheat_K": 5,
+        "subcooling_K": 5,
+        "isentropic_efficiency": 0.72,
+        "motor_efficiency": 0.9,
+        "volumetric_efficiency": 0.85,
+        "displacement_cm3_rev": 90,
+        "speed_rpm": 1000
+      }
+    ]
+  },
+  "L1_04": {
+    "level": 1,
+    "task": "Rate the cycle at evaporating and condensing saturation temperatures of 5 and 43 C, respectively.",
+    "points": [
+      {
+        "fluid": "R134a",
+        "Te_C": 5,
+        "Tc_C": 43,
+        "superheat_K": 5,
+        "subcooling_K": 5,
+        "isentropic_efficiency": 0.72,
+        "motor_efficiency": 0.9,
+        "volumetric_efficiency": 0.85,
+        "displacement_cm3_rev": 90,
+        "speed_rpm": 1000
+      }
+    ]
+  },
+  "L1_05": {
+    "level": 1,
+    "task": "Rate the cycle at evaporating and condensing saturation temperatures of 10 and 49 C, respectively.",
+    "points": [
+      {
+        "fluid": "R134a",
+        "Te_C": 10,
+        "Tc_C": 49,
+        "superheat_K": 5,
+        "subcooling_K": 5,
+        "isentropic_efficiency": 0.72,
+        "motor_efficiency": 0.9,
+        "volumetric_efficiency": 0.85,
+        "displacement_cm3_rev": 90,
+        "speed_rpm": 1000
+      }
+    ]
+  },
+  "L1_06": {
+    "level": 1,
+    "task": "Rate the cycle at evaporating and condensing saturation temperatures of -8 and 32 C, respectively.",
+    "points": [
+      {
+        "fluid": "R290",
+        "Te_C": -8,
+        "Tc_C": 32,
+        "superheat_K": 5,
+        "subcooling_K": 5,
+        "isentropic_efficiency": 0.72,
+        "motor_efficiency": 0.9,
+        "volumetric_efficiency": 0.85,
+        "displacement_cm3_rev": 90,
+        "speed_rpm": 1000
+      }
+    ]
+  },
+  "L1_07": {
+    "level": 1,
+    "task": "Rate the cycle at evaporating and condensing saturation temperatures of -3 and 40 C, respectively.",
+    "points": [
+      {
+        "fluid": "R290",
+        "Te_C": -3,
+        "Tc_C": 40,
+        "superheat_K": 5,
+        "subcooling_K": 5,
+        "isentropic_efficiency": 0.72,
+        "motor_efficiency": 0.9,
+        "volumetric_efficiency": 0.85,
+        "displacement_cm3_rev": 90,
+        "speed_rpm": 1000
+      }
+    ]
+  },
+  "L1_08": {
+    "level": 1,
+    "task": "Rate the cycle at evaporating and condensing saturation temperatures of 2 and 35 C, respectively.",
+    "points": [
+      {
+        "fluid": "R290",
+        "Te_C": 2,
+        "Tc_C": 35,
+        "superheat_K": 5,
+        "subcooling_K": 5,
+        "isentropic_efficiency": 0.72,
+        "motor_efficiency": 0.9,
+        "volumetric_efficiency": 0.85,
+        "displacement_cm3_rev": 90,
+        "speed_rpm": 1000
+      }
+    ]
+  },
+  "L1_09": {
+    "level": 1,
+    "task": "Rate the cycle at evaporating and condensing saturation temperatures of 5 and 43 C, respectively.",
+    "points": [
+      {
+        "fluid": "R290",
+        "Te_C": 5,
+        "Tc_C": 43,
+        "superheat_K": 5,
+        "subcooling_K": 5,
+        "isentropic_efficiency": 0.72,
+        "motor_efficiency": 0.9,
+        "volumetric_efficiency": 0.85,
+        "displacement_cm3_rev": 90,
+        "speed_rpm": 1000
+      }
+    ]
+  },
+  "L1_10": {
+    "level": 1,
+    "task": "Rate the cycle at evaporating and condensing saturation temperatures of 10 and 49 C, respectively.",
+    "points": [
+      {
+        "fluid": "R290",
+        "Te_C": 10,
+        "Tc_C": 49,
+        "superheat_K": 5,
+        "subcooling_K": 5,
+        "isentropic_efficiency": 0.72,
+        "motor_efficiency": 0.9,
+        "volumetric_efficiency": 0.85,
+        "displacement_cm3_rev": 90,
+        "speed_rpm": 1000
+      }
+    ]
+  },
+  "L2_01": {
+    "level": 2,
+    "task": "At evaporating and condensing saturation temperatures of -6 and 31 C, raise condensing temperature to 38 C. Rate before and after, in that order, keeping everything else fixed.",
+    "points": [
+      {
+        "fluid": "R134a",
+        "Te_C": -6,
+        "Tc_C": 31,
+        "superheat_K": 5,
+        "subcooling_K": 5,
+        "isentropic_efficiency": 0.72,
+        "motor_efficiency": 0.9,
+        "volumetric_efficiency": 0.85,
+        "displacement_cm3_rev": 90,
+        "speed_rpm": 1000
+      },
+      {
+        "fluid": "R134a",
+        "Te_C": -6,
+        "Tc_C": 38,
+        "superheat_K": 5,
+        "subcooling_K": 5,
+        "isentropic_efficiency": 0.72,
+        "motor_efficiency": 0.9,
+        "volumetric_efficiency": 0.85,
+        "displacement_cm3_rev": 90,
+        "speed_rpm": 1000
+      }
+    ]
+  },
+  "L2_06": {
+    "level": 2,
+    "task": "At evaporating and condensing saturation temperatures of -6 and 31 C, reduce isentropic efficiency to 0.62. Rate before and after, in that order, keeping everything else fixed.",
+    "points": [
+      {
+        "fluid": "R134a",
+        "Te_C": -6,
+        "Tc_C": 31,
+        "superheat_K": 5,
+        "subcooling_K": 5,
+        "isentropic_efficiency": 0.72,
+        "motor_efficiency": 0.9,
+        "volumetric_efficiency": 0.85,
+        "displacement_cm3_rev": 90,
+        "speed_rpm": 1000
+      },
+      {
+        "fluid": "R134a",
+        "Te_C": -6,
+        "Tc_C": 31,
+        "superheat_K": 5,
+        "subcooling_K": 5,
+        "isentropic_efficiency": 0.62,
+        "motor_efficiency": 0.9,
+        "volumetric_efficiency": 0.85,
+        "displacement_cm3_rev": 90,
+        "speed_rpm": 1000
+      }
+    ]
+  },
+  "L2_02": {
+    "level": 2,
+    "task": "At evaporating and condensing saturation temperatures of -1 and 36 C, raise condensing temperature to 43 C. Rate before and after, in that order, keeping everything else fixed.",
+    "points": [
+      {
+        "fluid": "R134a",
+        "Te_C": -1,
+        "Tc_C": 36,
+        "superheat_K": 5,
+        "subcooling_K": 5,
+        "isentropic_efficiency": 0.72,
+        "motor_efficiency": 0.9,
+        "volumetric_efficiency": 0.85,
+        "displacement_cm3_rev": 90,
+        "speed_rpm": 1000
+      },
+      {
+        "fluid": "R134a",
+        "Te_C": -1,
+        "Tc_C": 43,
+        "superheat_K": 5,
+        "subcooling_K": 5,
+        "isentropic_efficiency": 0.72,
+        "motor_efficiency": 0.9,
+        "volumetric_efficiency": 0.85,
+        "displacement_cm3_rev": 90,
+        "speed_rpm": 1000
+      }
+    ]
+  },
+  "L2_07": {
+    "level": 2,
+    "task": "At evaporating and condensing saturation temperatures of -1 and 36 C, reduce isentropic efficiency to 0.62. Rate before and after, in that order, keeping everything else fixed.",
+    "points": [
+      {
+        "fluid": "R134a",
+        "Te_C": -1,
+        "Tc_C": 36,
+        "superheat_K": 5,
+        "subcooling_K": 5,
+        "isentropic_efficiency": 0.72,
+        "motor_efficiency": 0.9,
+        "volumetric_efficiency": 0.85,
+        "displacement_cm3_rev": 90,
+        "speed_rpm": 1000
+      },
+      {
+        "fluid": "R134a",
+        "Te_C": -1,
+        "Tc_C": 36,
+        "superheat_K": 5,
+        "subcooling_K": 5,
+        "isentropic_efficiency": 0.62,
+        "motor_efficiency": 0.9,
+        "volumetric_efficiency": 0.85,
+        "displacement_cm3_rev": 90,
+        "speed_rpm": 1000
+      }
+    ]
+  },
+  "L2_03": {
+    "level": 2,
+    "task": "At evaporating and condensing saturation temperatures of 3 and 39 C, raise condensing temperature to 46 C. Rate before and after, in that order, keeping everything else fixed.",
+    "points": [
+      {
+        "fluid": "R134a",
+        "Te_C": 3,
+        "Tc_C": 39,
+        "superheat_K": 5,
+        "subcooling_K": 5,
+        "isentropic_efficiency": 0.72,
+        "motor_efficiency": 0.9,
+        "volumetric_efficiency": 0.85,
+        "displacement_cm3_rev": 90,
+        "speed_rpm": 1000
+      },
+      {
+        "fluid": "R134a",
+        "Te_C": 3,
+        "Tc_C": 46,
+        "superheat_K": 5,
+        "subcooling_K": 5,
+        "isentropic_efficiency": 0.72,
+        "motor_efficiency": 0.9,
+        "volumetric_efficiency": 0.85,
+        "displacement_cm3_rev": 90,
+        "speed_rpm": 1000
+      }
+    ]
+  },
+  "L2_08": {
+    "level": 2,
+    "task": "At evaporating and condensing saturation temperatures of 3 and 39 C, reduce isentropic efficiency to 0.62. Rate before and after, in that order, keeping everything else fixed.",
+    "points": [
+      {
+        "fluid": "R134a",
+        "Te_C": 3,
+        "Tc_C": 39,
+        "superheat_K": 5,
+        "subcooling_K": 5,
+        "isentropic_efficiency": 0.72,
+        "motor_efficiency": 0.9,
+        "volumetric_efficiency": 0.85,
+        "displacement_cm3_rev": 90,
+        "speed_rpm": 1000
+      },
+      {
+        "fluid": "R134a",
+        "Te_C": 3,
+        "Tc_C": 39,
+        "superheat_K": 5,
+        "subcooling_K": 5,
+        "isentropic_efficiency": 0.62,
+        "motor_efficiency": 0.9,
+        "volumetric_efficiency": 0.85,
+        "displacement_cm3_rev": 90,
+        "speed_rpm": 1000
+      }
+    ]
+  },
+  "L2_04": {
+    "level": 2,
+    "task": "At evaporating and condensing saturation temperatures of 7 and 41 C, raise condensing temperature to 48 C. Rate before and after, in that order, keeping everything else fixed.",
+    "points": [
+      {
+        "fluid": "R134a",
+        "Te_C": 7,
+        "Tc_C": 41,
+        "superheat_K": 5,
+        "subcooling_K": 5,
+        "isentropic_efficiency": 0.72,
+        "motor_efficiency": 0.9,
+        "volumetric_efficiency": 0.85,
+        "displacement_cm3_rev": 90,
+        "speed_rpm": 1000
+      },
+      {
+        "fluid": "R134a",
+        "Te_C": 7,
+        "Tc_C": 48,
+        "superheat_K": 5,
+        "subcooling_K": 5,
+        "isentropic_efficiency": 0.72,
+        "motor_efficiency": 0.9,
+        "volumetric_efficiency": 0.85,
+        "displacement_cm3_rev": 90,
+        "speed_rpm": 1000
+      }
+    ]
+  },
+  "L2_09": {
+    "level": 2,
+    "task": "At evaporating and condensing saturation temperatures of 7 and 41 C, reduce isentropic efficiency to 0.62. Rate before and after, in that order, keeping everything else fixed.",
+    "points": [
+      {
+        "fluid": "R134a",
+        "Te_C": 7,
+        "Tc_C": 41,
+        "superheat_K": 5,
+        "subcooling_K": 5,
+        "isentropic_efficiency": 0.72,
+        "motor_efficiency": 0.9,
+        "volumetric_efficiency": 0.85,
+        "displacement_cm3_rev": 90,
+        "speed_rpm": 1000
+      },
+      {
+        "fluid": "R134a",
+        "Te_C": 7,
+        "Tc_C": 41,
+        "superheat_K": 5,
+        "subcooling_K": 5,
+        "isentropic_efficiency": 0.62,
+        "motor_efficiency": 0.9,
+        "volumetric_efficiency": 0.85,
+        "displacement_cm3_rev": 90,
+        "speed_rpm": 1000
+      }
+    ]
+  },
+  "L2_05": {
+    "level": 2,
+    "task": "At evaporating and condensing saturation temperatures of 9 and 44 C, raise condensing temperature to 51 C. Rate before and after, in that order, keeping everything else fixed.",
+    "points": [
+      {
+        "fluid": "R134a",
+        "Te_C": 9,
+        "Tc_C": 44,
+        "superheat_K": 5,
+        "subcooling_K": 5,
+        "isentropic_efficiency": 0.72,
+        "motor_efficiency": 0.9,
+        "volumetric_efficiency": 0.85,
+        "displacement_cm3_rev": 90,
+        "speed_rpm": 1000
+      },
+      {
+        "fluid": "R134a",
+        "Te_C": 9,
+        "Tc_C": 51,
+        "superheat_K": 5,
+        "subcooling_K": 5,
+        "isentropic_efficiency": 0.72,
+        "motor_efficiency": 0.9,
+        "volumetric_efficiency": 0.85,
+        "displacement_cm3_rev": 90,
+        "speed_rpm": 1000
+      }
+    ]
+  },
+  "L2_10": {
+    "level": 2,
+    "task": "At evaporating and condensing saturation temperatures of 9 and 44 C, reduce isentropic efficiency to 0.62. Rate before and after, in that order, keeping everything else fixed.",
+    "points": [
+      {
+        "fluid": "R134a",
+        "Te_C": 9,
+        "Tc_C": 44,
+        "superheat_K": 5,
+        "subcooling_K": 5,
+        "isentropic_efficiency": 0.72,
+        "motor_efficiency": 0.9,
+        "volumetric_efficiency": 0.85,
+        "displacement_cm3_rev": 90,
+        "speed_rpm": 1000
+      },
+      {
+        "fluid": "R134a",
+        "Te_C": 9,
+        "Tc_C": 44,
+        "superheat_K": 5,
+        "subcooling_K": 5,
+        "isentropic_efficiency": 0.62,
+        "motor_efficiency": 0.9,
+        "volumetric_efficiency": 0.85,
+        "displacement_cm3_rev": 90,
+        "speed_rpm": 1000
+      }
+    ]
+  },
+  "L3_01": {
+    "level": 3,
+    "task": "Initially the evaporator has 37.8 m of active straight tube in total and the condenser has 33.0 m. Reduce the condenser total by 18%, keeping the tube count and all other inputs fixed. Rate before and after in that order.",
+    "points": [
+      {
+        "fluid": "R134a",
+        "superheat_K": 5,
+        "subcooling_K": 5,
+        "compressor_speed_rpm": 1000,
+        "compressor_displacement_cm3_rev": 90,
+        "compressor_volumetric_efficiency": 0.85,
+        "compressor_isentropic_efficiency": 0.72,
+        "compressor_motor_efficiency": 0.9,
+        "evaporator_air_C": 26,
+        "condenser_air_C": 35,
+        "evaporator_coil": {
+          "geometry": {
+            "tube_length_m": 0.44999999999999996
+          }
+        },
+        "condenser_coil": {
+          "geometry": {
+            "tube_length_m": 1.1
+          }
+        }
+      },
+      {
+        "fluid": "R134a",
+        "superheat_K": 5,
+        "subcooling_K": 5,
+        "compressor_speed_rpm": 1000,
+        "compressor_displacement_cm3_rev": 90,
+        "compressor_volumetric_efficiency": 0.85,
+        "compressor_isentropic_efficiency": 0.72,
+        "compressor_motor_efficiency": 0.9,
+        "evaporator_air_C": 26,
+        "condenser_air_C": 35,
+        "evaporator_coil": {
+          "geometry": {
+            "tube_length_m": 0.44999999999999996
+          }
+        },
+        "condenser_coil": {
+          "geometry": {
+            "tube_length_m": 0.902
+          }
+        }
+      }
+    ]
+  },
+  "L3_02": {
+    "level": 3,
+    "task": "Initially the evaporator has 37.8 m of active straight tube in total and the condenser has 33.0 m. Reduce the condenser total by 9%, keeping the tube count and all other inputs fixed. Rate before and after in that order.",
+    "points": [
+      {
+        "fluid": "R134a",
+        "superheat_K": 5,
+        "subcooling_K": 5,
+        "compressor_speed_rpm": 1000,
+        "compressor_displacement_cm3_rev": 90,
+        "compressor_volumetric_efficiency": 0.85,
+        "compressor_isentropic_efficiency": 0.72,
+        "compressor_motor_efficiency": 0.9,
+        "evaporator_air_C": 26,
+        "condenser_air_C": 35,
+        "evaporator_coil": {
+          "geometry": {
+            "tube_length_m": 0.44999999999999996
+          }
+        },
+        "condenser_coil": {
+          "geometry": {
+            "tube_length_m": 1.1
+          }
+        }
+      },
+      {
+        "fluid": "R134a",
+        "superheat_K": 5,
+        "subcooling_K": 5,
+        "compressor_speed_rpm": 1000,
+        "compressor_displacement_cm3_rev": 90,
+        "compressor_volumetric_efficiency": 0.85,
+        "compressor_isentropic_efficiency": 0.72,
+        "compressor_motor_efficiency": 0.9,
+        "evaporator_air_C": 26,
+        "condenser_air_C": 35,
+        "evaporator_coil": {
+          "geometry": {
+            "tube_length_m": 0.44999999999999996
+          }
+        },
+        "condenser_coil": {
+          "geometry": {
+            "tube_length_m": 1.0010000000000001
+          }
+        }
+      }
+    ]
+  },
+  "L3_03": {
+    "level": 3,
+    "task": "Initially the evaporator has 37.8 m of active straight tube in total and the condenser has 33.0 m. Increase the condenser total by 6%, keeping the tube count and all other inputs fixed. Rate before and after in that order.",
+    "points": [
+      {
+        "fluid": "R134a",
+        "superheat_K": 5,
+        "subcooling_K": 5,
+        "compressor_speed_rpm": 1000,
+        "compressor_displacement_cm3_rev": 90,
+        "compressor_volumetric_efficiency": 0.85,
+        "compressor_isentropic_efficiency": 0.72,
+        "compressor_motor_efficiency": 0.9,
+        "evaporator_air_C": 26,
+        "condenser_air_C": 35,
+        "evaporator_coil": {
+          "geometry": {
+            "tube_length_m": 0.44999999999999996
+          }
+        },
+        "condenser_coil": {
+          "geometry": {
+            "tube_length_m": 1.1
+          }
+        }
+      },
+      {
+        "fluid": "R134a",
+        "superheat_K": 5,
+        "subcooling_K": 5,
+        "compressor_speed_rpm": 1000,
+        "compressor_displacement_cm3_rev": 90,
+        "compressor_volumetric_efficiency": 0.85,
+        "compressor_isentropic_efficiency": 0.72,
+        "compressor_motor_efficiency": 0.9,
+        "evaporator_air_C": 26,
+        "condenser_air_C": 35,
+        "evaporator_coil": {
+          "geometry": {
+            "tube_length_m": 0.44999999999999996
+          }
+        },
+        "condenser_coil": {
+          "geometry": {
+            "tube_length_m": 1.1660000000000001
+          }
+        }
+      }
+    ]
+  },
+  "L3_04": {
+    "level": 3,
+    "task": "Initially the evaporator has 37.8 m of active straight tube in total and the condenser has 33.0 m. Increase the condenser total by 14%, keeping the tube count and all other inputs fixed. Rate before and after in that order.",
+    "points": [
+      {
+        "fluid": "R134a",
+        "superheat_K": 5,
+        "subcooling_K": 5,
+        "compressor_speed_rpm": 1000,
+        "compressor_displacement_cm3_rev": 90,
+        "compressor_volumetric_efficiency": 0.85,
+        "compressor_isentropic_efficiency": 0.72,
+        "compressor_motor_efficiency": 0.9,
+        "evaporator_air_C": 26,
+        "condenser_air_C": 35,
+        "evaporator_coil": {
+          "geometry": {
+            "tube_length_m": 0.44999999999999996
+          }
+        },
+        "condenser_coil": {
+          "geometry": {
+            "tube_length_m": 1.1
+          }
+        }
+      },
+      {
+        "fluid": "R134a",
+        "superheat_K": 5,
+        "subcooling_K": 5,
+        "compressor_speed_rpm": 1000,
+        "compressor_displacement_cm3_rev": 90,
+        "compressor_volumetric_efficiency": 0.85,
+        "compressor_isentropic_efficiency": 0.72,
+        "compressor_motor_efficiency": 0.9,
+        "evaporator_air_C": 26,
+        "condenser_air_C": 35,
+        "evaporator_coil": {
+          "geometry": {
+            "tube_length_m": 0.44999999999999996
+          }
+        },
+        "condenser_coil": {
+          "geometry": {
+            "tube_length_m": 1.2540000000000002
+          }
+        }
+      }
+    ]
+  },
+  "L3_05": {
+    "level": 3,
+    "task": "Initially the evaporator has 37.8 m of active straight tube in total and the condenser has 33.0 m. Increase the condenser total by 22%, keeping the tube count and all other inputs fixed. Rate before and after in that order.",
+    "points": [
+      {
+        "fluid": "R134a",
+        "superheat_K": 5,
+        "subcooling_K": 5,
+        "compressor_speed_rpm": 1000,
+        "compressor_displacement_cm3_rev": 90,
+        "compressor_volumetric_efficiency": 0.85,
+        "compressor_isentropic_efficiency": 0.72,
+        "compressor_motor_efficiency": 0.9,
+        "evaporator_air_C": 26,
+        "condenser_air_C": 35,
+        "evaporator_coil": {
+          "geometry": {
+            "tube_length_m": 0.44999999999999996
+          }
+        },
+        "condenser_coil": {
+          "geometry": {
+            "tube_length_m": 1.1
+          }
+        }
+      },
+      {
+        "fluid": "R134a",
+        "superheat_K": 5,
+        "subcooling_K": 5,
+        "compressor_speed_rpm": 1000,
+        "compressor_displacement_cm3_rev": 90,
+        "compressor_volumetric_efficiency": 0.85,
+        "compressor_isentropic_efficiency": 0.72,
+        "compressor_motor_efficiency": 0.9,
+        "evaporator_air_C": 26,
+        "condenser_air_C": 35,
+        "evaporator_coil": {
+          "geometry": {
+            "tube_length_m": 0.44999999999999996
+          }
+        },
+        "condenser_coil": {
+          "geometry": {
+            "tube_length_m": 1.3419999999999999
+          }
+        }
+      }
+    ]
+  },
+  "L3_06": {
+    "level": 3,
+    "task": "Initially the evaporator has 37.8 m of active straight tube in total and the condenser has 33.0 m. Reduce the evaporator total by 18%, keeping the tube count and all other inputs fixed. Rate before and after in that order.",
+    "points": [
+      {
+        "fluid": "R134a",
+        "superheat_K": 5,
+        "subcooling_K": 5,
+        "compressor_speed_rpm": 1000,
+        "compressor_displacement_cm3_rev": 90,
+        "compressor_volumetric_efficiency": 0.85,
+        "compressor_isentropic_efficiency": 0.72,
+        "compressor_motor_efficiency": 0.9,
+        "evaporator_air_C": 26,
+        "condenser_air_C": 35,
+        "evaporator_coil": {
+          "geometry": {
+            "tube_length_m": 0.44999999999999996
+          }
+        },
+        "condenser_coil": {
+          "geometry": {
+            "tube_length_m": 1.1
+          }
+        }
+      },
+      {
+        "fluid": "R134a",
+        "superheat_K": 5,
+        "subcooling_K": 5,
+        "compressor_speed_rpm": 1000,
+        "compressor_displacement_cm3_rev": 90,
+        "compressor_volumetric_efficiency": 0.85,
+        "compressor_isentropic_efficiency": 0.72,
+        "compressor_motor_efficiency": 0.9,
+        "evaporator_air_C": 26,
+        "condenser_air_C": 35,
+        "evaporator_coil": {
+          "geometry": {
+            "tube_length_m": 0.369
+          }
+        },
+        "condenser_coil": {
+          "geometry": {
+            "tube_length_m": 1.1
+          }
+        }
+      }
+    ]
+  },
+  "L3_07": {
+    "level": 3,
+    "task": "Initially the evaporator has 37.8 m of active straight tube in total and the condenser has 33.0 m. Reduce the evaporator total by 9%, keeping the tube count and all other inputs fixed. Rate before and after in that order.",
+    "points": [
+      {
+        "fluid": "R134a",
+        "superheat_K": 5,
+        "subcooling_K": 5,
+        "compressor_speed_rpm": 1000,
+        "compressor_displacement_cm3_rev": 90,
+        "compressor_volumetric_efficiency": 0.85,
+        "compressor_isentropic_efficiency": 0.72,
+        "compressor_motor_efficiency": 0.9,
+        "evaporator_air_C": 26,
+        "condenser_air_C": 35,
+        "evaporator_coil": {
+          "geometry": {
+            "tube_length_m": 0.44999999999999996
+          }
+        },
+        "condenser_coil": {
+          "geometry": {
+            "tube_length_m": 1.1
+          }
+        }
+      },
+      {
+        "fluid": "R134a",
+        "superheat_K": 5,
+        "subcooling_K": 5,
+        "compressor_speed_rpm": 1000,
+        "compressor_displacement_cm3_rev": 90,
+        "compressor_volumetric_efficiency": 0.85,
+        "compressor_isentropic_efficiency": 0.72,
+        "compressor_motor_efficiency": 0.9,
+        "evaporator_air_C": 26,
+        "condenser_air_C": 35,
+        "evaporator_coil": {
+          "geometry": {
+            "tube_length_m": 0.4095
+          }
+        },
+        "condenser_coil": {
+          "geometry": {
+            "tube_length_m": 1.1
+          }
+        }
+      }
+    ]
+  },
+  "L3_08": {
+    "level": 3,
+    "task": "Initially the evaporator has 37.8 m of active straight tube in total and the condenser has 33.0 m. Increase the evaporator total by 6%, keeping the tube count and all other inputs fixed. Rate before and after in that order.",
+    "points": [
+      {
+        "fluid": "R134a",
+        "superheat_K": 5,
+        "subcooling_K": 5,
+        "compressor_speed_rpm": 1000,
+        "compressor_displacement_cm3_rev": 90,
+        "compressor_volumetric_efficiency": 0.85,
+        "compressor_isentropic_efficiency": 0.72,
+        "compressor_motor_efficiency": 0.9,
+        "evaporator_air_C": 26,
+        "condenser_air_C": 35,
+        "evaporator_coil": {
+          "geometry": {
+            "tube_length_m": 0.44999999999999996
+          }
+        },
+        "condenser_coil": {
+          "geometry": {
+            "tube_length_m": 1.1
+          }
+        }
+      },
+      {
+        "fluid": "R134a",
+        "superheat_K": 5,
+        "subcooling_K": 5,
+        "compressor_speed_rpm": 1000,
+        "compressor_displacement_cm3_rev": 90,
+        "compressor_volumetric_efficiency": 0.85,
+        "compressor_isentropic_efficiency": 0.72,
+        "compressor_motor_efficiency": 0.9,
+        "evaporator_air_C": 26,
+        "condenser_air_C": 35,
+        "evaporator_coil": {
+          "geometry": {
+            "tube_length_m": 0.477
+          }
+        },
+        "condenser_coil": {
+          "geometry": {
+            "tube_length_m": 1.1
+          }
+        }
+      }
+    ]
+  },
+  "L3_09": {
+    "level": 3,
+    "task": "Initially the evaporator has 37.8 m of active straight tube in total and the condenser has 33.0 m. Increase the evaporator total by 14%, keeping the tube count and all other inputs fixed. Rate before and after in that order.",
+    "points": [
+      {
+        "fluid": "R134a",
+        "superheat_K": 5,
+        "subcooling_K": 5,
+        "compressor_speed_rpm": 1000,
+        "compressor_displacement_cm3_rev": 90,
+        "compressor_volumetric_efficiency": 0.85,
+        "compressor_isentropic_efficiency": 0.72,
+        "compressor_motor_efficiency": 0.9,
+        "evaporator_air_C": 26,
+        "condenser_air_C": 35,
+        "evaporator_coil": {
+          "geometry": {
+            "tube_length_m": 0.44999999999999996
+          }
+        },
+        "condenser_coil": {
+          "geometry": {
+            "tube_length_m": 1.1
+          }
+        }
+      },
+      {
+        "fluid": "R134a",
+        "superheat_K": 5,
+        "subcooling_K": 5,
+        "compressor_speed_rpm": 1000,
+        "compressor_displacement_cm3_rev": 90,
+        "compressor_volumetric_efficiency": 0.85,
+        "compressor_isentropic_efficiency": 0.72,
+        "compressor_motor_efficiency": 0.9,
+        "evaporator_air_C": 26,
+        "condenser_air_C": 35,
+        "evaporator_coil": {
+          "geometry": {
+            "tube_length_m": 0.513
+          }
+        },
+        "condenser_coil": {
+          "geometry": {
+            "tube_length_m": 1.1
+          }
+        }
+      }
+    ]
+  },
+  "L3_10": {
+    "level": 3,
+    "task": "Initially the evaporator has 37.8 m of active straight tube in total and the condenser has 33.0 m. Increase the evaporator total by 22%, keeping the tube count and all other inputs fixed. Rate before and after in that order.",
+    "points": [
+      {
+        "fluid": "R134a",
+        "superheat_K": 5,
+        "subcooling_K": 5,
+        "compressor_speed_rpm": 1000,
+        "compressor_displacement_cm3_rev": 90,
+        "compressor_volumetric_efficiency": 0.85,
+        "compressor_isentropic_efficiency": 0.72,
+        "compressor_motor_efficiency": 0.9,
+        "evaporator_air_C": 26,
+        "condenser_air_C": 35,
+        "evaporator_coil": {
+          "geometry": {
+            "tube_length_m": 0.44999999999999996
+          }
+        },
+        "condenser_coil": {
+          "geometry": {
+            "tube_length_m": 1.1
+          }
+        }
+      },
+      {
+        "fluid": "R134a",
+        "superheat_K": 5,
+        "subcooling_K": 5,
+        "compressor_speed_rpm": 1000,
+        "compressor_displacement_cm3_rev": 90,
+        "compressor_volumetric_efficiency": 0.85,
+        "compressor_isentropic_efficiency": 0.72,
+        "compressor_motor_efficiency": 0.9,
+        "evaporator_air_C": 26,
+        "condenser_air_C": 35,
+        "evaporator_coil": {
+          "geometry": {
+            "tube_length_m": 0.5489999999999999
+          }
+        },
+        "condenser_coil": {
+          "geometry": {
+            "tube_length_m": 1.1
+          }
+        }
+      }
+    ]
+  },
+  "L4_01": {
+    "level": 4,
+    "task": "Maximise cooling COP with exactly 66 m of active straight tubes shared between the evaporator and condenser. Evaluate every available condenser total length [21, 27, 33, 39, 45] m in that order. Allocate the remainder to the evaporator. Report the best condenser total length in m.",
+    "points": [
+      {
+        "fluid": "R134a",
+        "superheat_K": 5,
+        "subcooling_K": 5,
+        "compressor_speed_rpm": 1000,
+        "compressor_displacement_cm3_rev": 90,
+        "compressor_volumetric_efficiency": 0.85,
+        "compressor_isentropic_efficiency": 0.72,
+        "compressor_motor_efficiency": 0.9,
+        "evaporator_air_C": 26,
+        "condenser_air_C": 28,
+        "evaporator_coil": {
+          "geometry": {
+            "tube_length_m": 0.5357142857142857
+          }
+        },
+        "condenser_coil": {
+          "geometry": {
+            "tube_length_m": 0.7
+          }
+        }
+      },
+      {
+        "fluid": "R134a",
+        "superheat_K": 5,
+        "subcooling_K": 5,
+        "compressor_speed_rpm": 1000,
+        "compressor_displacement_cm3_rev": 90,
+        "compressor_volumetric_efficiency": 0.85,
+        "compressor_isentropic_efficiency": 0.72,
+        "compressor_motor_efficiency": 0.9,
+        "evaporator_air_C": 26,
+        "condenser_air_C": 28,
+        "evaporator_coil": {
+          "geometry": {
+            "tube_length_m": 0.4642857142857143
+          }
+        },
+        "condenser_coil": {
+          "geometry": {
+            "tube_length_m": 0.9
+          }
+        }
+      },
+      {
+        "fluid": "R134a",
+        "superheat_K": 5,
+        "subcooling_K": 5,
+        "compressor_speed_rpm": 1000,
+        "compressor_displacement_cm3_rev": 90,
+        "compressor_volumetric_efficiency": 0.85,
+        "compressor_isentropic_efficiency": 0.72,
+        "compressor_motor_efficiency": 0.9,
+        "evaporator_air_C": 26,
+        "condenser_air_C": 28,
+        "evaporator_coil": {
+          "geometry": {
+            "tube_length_m": 0.39285714285714285
+          }
+        },
+        "condenser_coil": {
+          "geometry": {
+            "tube_length_m": 1.1
+          }
+        }
+      },
+      {
+        "fluid": "R134a",
+        "superheat_K": 5,
+        "subcooling_K": 5,
+        "compressor_speed_rpm": 1000,
+        "compressor_displacement_cm3_rev": 90,
+        "compressor_volumetric_efficiency": 0.85,
+        "compressor_isentropic_efficiency": 0.72,
+        "compressor_motor_efficiency": 0.9,
+        "evaporator_air_C": 26,
+        "condenser_air_C": 28,
+        "evaporator_coil": {
+          "geometry": {
+            "tube_length_m": 0.32142857142857145
+          }
+        },
+        "condenser_coil": {
+          "geometry": {
+            "tube_length_m": 1.3
+          }
+        }
+      },
+      {
+        "fluid": "R134a",
+        "superheat_K": 5,
+        "subcooling_K": 5,
+        "compressor_speed_rpm": 1000,
+        "compressor_displacement_cm3_rev": 90,
+        "compressor_volumetric_efficiency": 0.85,
+        "compressor_isentropic_efficiency": 0.72,
+        "compressor_motor_efficiency": 0.9,
+        "evaporator_air_C": 26,
+        "condenser_air_C": 28,
+        "evaporator_coil": {
+          "geometry": {
+            "tube_length_m": 0.25
+          }
+        },
+        "condenser_coil": {
+          "geometry": {
+            "tube_length_m": 1.5
+          }
+        }
+      }
+    ]
+  },
+  "L4_02": {
+    "level": 4,
+    "task": "Maximise cooling COP with exactly 66 m of active straight tubes shared between the evaporator and condenser. Evaluate every available condenser total length [21, 27, 33, 39, 45] m in that order. Allocate the remainder to the evaporator. Report the best condenser total length in m.",
+    "points": [
+      {
+        "fluid": "R134a",
+        "superheat_K": 5,
+        "subcooling_K": 5,
+        "compressor_speed_rpm": 1000,
+        "compressor_displacement_cm3_rev": 90,
+        "compressor_volumetric_efficiency": 0.85,
+        "compressor_isentropic_efficiency": 0.72,
+        "compressor_motor_efficiency": 0.9,
+        "evaporator_air_C": 26,
+        "condenser_air_C": 31,
+        "evaporator_coil": {
+          "geometry": {
+            "tube_length_m": 0.5357142857142857
+          }
+        },
+        "condenser_coil": {
+          "geometry": {
+            "tube_length_m": 0.7
+          }
+        }
+      },
+      {
+        "fluid": "R134a",
+        "superheat_K": 5,
+        "subcooling_K": 5,
+        "compressor_speed_rpm": 1000,
+        "compressor_displacement_cm3_rev": 90,
+        "compressor_volumetric_efficiency": 0.85,
+        "compressor_isentropic_efficiency": 0.72,
+        "compressor_motor_efficiency": 0.9,
+        "evaporator_air_C": 26,
+        "condenser_air_C": 31,
+        "evaporator_coil": {
+          "geometry": {
+            "tube_length_m": 0.4642857142857143
+          }
+        },
+        "condenser_coil": {
+          "geometry": {
+            "tube_length_m": 0.9
+          }
+        }
+      },
+      {
+        "fluid": "R134a",
+        "superheat_K": 5,
+        "subcooling_K": 5,
+        "compressor_speed_rpm": 1000,
+        "compressor_displacement_cm3_rev": 90,
+        "compressor_volumetric_efficiency": 0.85,
+        "compressor_isentropic_efficiency": 0.72,
+        "compressor_motor_efficiency": 0.9,
+        "evaporator_air_C": 26,
+        "condenser_air_C": 31,
+        "evaporator_coil": {
+          "geometry": {
+            "tube_length_m": 0.39285714285714285
+          }
+        },
+        "condenser_coil": {
+          "geometry": {
+            "tube_length_m": 1.1
+          }
+        }
+      },
+      {
+        "fluid": "R134a",
+        "superheat_K": 5,
+        "subcooling_K": 5,
+        "compressor_speed_rpm": 1000,
+        "compressor_displacement_cm3_rev": 90,
+        "compressor_volumetric_efficiency": 0.85,
+        "compressor_isentropic_efficiency": 0.72,
+        "compressor_motor_efficiency": 0.9,
+        "evaporator_air_C": 26,
+        "condenser_air_C": 31,
+        "evaporator_coil": {
+          "geometry": {
+            "tube_length_m": 0.32142857142857145
+          }
+        },
+        "condenser_coil": {
+          "geometry": {
+            "tube_length_m": 1.3
+          }
+        }
+      },
+      {
+        "fluid": "R134a",
+        "superheat_K": 5,
+        "subcooling_K": 5,
+        "compressor_speed_rpm": 1000,
+        "compressor_displacement_cm3_rev": 90,
+        "compressor_volumetric_efficiency": 0.85,
+        "compressor_isentropic_efficiency": 0.72,
+        "compressor_motor_efficiency": 0.9,
+        "evaporator_air_C": 26,
+        "condenser_air_C": 31,
+        "evaporator_coil": {
+          "geometry": {
+            "tube_length_m": 0.25
+          }
+        },
+        "condenser_coil": {
+          "geometry": {
+            "tube_length_m": 1.5
+          }
+        }
+      }
+    ]
+  },
+  "L4_03": {
+    "level": 4,
+    "task": "Maximise cooling COP with exactly 66 m of active straight tubes shared between the evaporator and condenser. Evaluate every available condenser total length [21, 27, 33, 39, 45] m in that order. Allocate the remainder to the evaporator. Report the best condenser total length in m.",
+    "points": [
+      {
+        "fluid": "R134a",
+        "superheat_K": 5,
+        "subcooling_K": 5,
+        "compressor_speed_rpm": 1000,
+        "compressor_displacement_cm3_rev": 90,
+        "compressor_volumetric_efficiency": 0.85,
+        "compressor_isentropic_efficiency": 0.72,
+        "compressor_motor_efficiency": 0.9,
+        "evaporator_air_C": 26,
+        "condenser_air_C": 34,
+        "evaporator_coil": {
+          "geometry": {
+            "tube_length_m": 0.5357142857142857
+          }
+        },
+        "condenser_coil": {
+          "geometry": {
+            "tube_length_m": 0.7
+          }
+        }
+      },
+      {
+        "fluid": "R134a",
+        "superheat_K": 5,
+        "subcooling_K": 5,
+        "compressor_speed_rpm": 1000,
+        "compressor_displacement_cm3_rev": 90,
+        "compressor_volumetric_efficiency": 0.85,
+        "compressor_isentropic_efficiency": 0.72,
+        "compressor_motor_efficiency": 0.9,
+        "evaporator_air_C": 26,
+        "condenser_air_C": 34,
+        "evaporator_coil": {
+          "geometry": {
+            "tube_length_m": 0.4642857142857143
+          }
+        },
+        "condenser_coil": {
+          "geometry": {
+            "tube_length_m": 0.9
+          }
+        }
+      },
+      {
+        "fluid": "R134a",
+        "superheat_K": 5,
+        "subcooling_K": 5,
+        "compressor_speed_rpm": 1000,
+        "compressor_displacement_cm3_rev": 90,
+        "compressor_volumetric_efficiency": 0.85,
+        "compressor_isentropic_efficiency": 0.72,
+        "compressor_motor_efficiency": 0.9,
+        "evaporator_air_C": 26,
+        "condenser_air_C": 34,
+        "evaporator_coil": {
+          "geometry": {
+            "tube_length_m": 0.39285714285714285
+          }
+        },
+        "condenser_coil": {
+          "geometry": {
+            "tube_length_m": 1.1
+          }
+        }
+      },
+      {
+        "fluid": "R134a",
+        "superheat_K": 5,
+        "subcooling_K": 5,
+        "compressor_speed_rpm": 1000,
+        "compressor_displacement_cm3_rev": 90,
+        "compressor_volumetric_efficiency": 0.85,
+        "compressor_isentropic_efficiency": 0.72,
+        "compressor_motor_efficiency": 0.9,
+        "evaporator_air_C": 26,
+        "condenser_air_C": 34,
+        "evaporator_coil": {
+          "geometry": {
+            "tube_length_m": 0.32142857142857145
+          }
+        },
+        "condenser_coil": {
+          "geometry": {
+            "tube_length_m": 1.3
+          }
+        }
+      },
+      {
+        "fluid": "R134a",
+        "superheat_K": 5,
+        "subcooling_K": 5,
+        "compressor_speed_rpm": 1000,
+        "compressor_displacement_cm3_rev": 90,
+        "compressor_volumetric_efficiency": 0.85,
+        "compressor_isentropic_efficiency": 0.72,
+        "compressor_motor_efficiency": 0.9,
+        "evaporator_air_C": 26,
+        "condenser_air_C": 34,
+        "evaporator_coil": {
+          "geometry": {
+            "tube_length_m": 0.25
+          }
+        },
+        "condenser_coil": {
+          "geometry": {
+            "tube_length_m": 1.5
+          }
+        }
+      }
+    ]
+  },
+  "L4_04": {
+    "level": 4,
+    "task": "Maximise cooling COP with exactly 66 m of active straight tubes shared between the evaporator and condenser. Evaluate every available condenser total length [21, 27, 33, 39, 45] m in that order. Allocate the remainder to the evaporator. Report the best condenser total length in m.",
+    "points": [
+      {
+        "fluid": "R134a",
+        "superheat_K": 5,
+        "subcooling_K": 5,
+        "compressor_speed_rpm": 1000,
+        "compressor_displacement_cm3_rev": 90,
+        "compressor_volumetric_efficiency": 0.85,
+        "compressor_isentropic_efficiency": 0.72,
+        "compressor_motor_efficiency": 0.9,
+        "evaporator_air_C": 26,
+        "condenser_air_C": 37,
+        "evaporator_coil": {
+          "geometry": {
+            "tube_length_m": 0.5357142857142857
+          }
+        },
+        "condenser_coil": {
+          "geometry": {
+            "tube_length_m": 0.7
+          }
+        }
+      },
+      {
+        "fluid": "R134a",
+        "superheat_K": 5,
+        "subcooling_K": 5,
+        "compressor_speed_rpm": 1000,
+        "compressor_displacement_cm3_rev": 90,
+        "compressor_volumetric_efficiency": 0.85,
+        "compressor_isentropic_efficiency": 0.72,
+        "compressor_motor_efficiency": 0.9,
+        "evaporator_air_C": 26,
+        "condenser_air_C": 37,
+        "evaporator_coil": {
+          "geometry": {
+            "tube_length_m": 0.4642857142857143
+          }
+        },
+        "condenser_coil": {
+          "geometry": {
+            "tube_length_m": 0.9
+          }
+        }
+      },
+      {
+        "fluid": "R134a",
+        "superheat_K": 5,
+        "subcooling_K": 5,
+        "compressor_speed_rpm": 1000,
+        "compressor_displacement_cm3_rev": 90,
+        "compressor_volumetric_efficiency": 0.85,
+        "compressor_isentropic_efficiency": 0.72,
+        "compressor_motor_efficiency": 0.9,
+        "evaporator_air_C": 26,
+        "condenser_air_C": 37,
+        "evaporator_coil": {
+          "geometry": {
+            "tube_length_m": 0.39285714285714285
+          }
+        },
+        "condenser_coil": {
+          "geometry": {
+            "tube_length_m": 1.1
+          }
+        }
+      },
+      {
+        "fluid": "R134a",
+        "superheat_K": 5,
+        "subcooling_K": 5,
+        "compressor_speed_rpm": 1000,
+        "compressor_displacement_cm3_rev": 90,
+        "compressor_volumetric_efficiency": 0.85,
+        "compressor_isentropic_efficiency": 0.72,
+        "compressor_motor_efficiency": 0.9,
+        "evaporator_air_C": 26,
+        "condenser_air_C": 37,
+        "evaporator_coil": {
+          "geometry": {
+            "tube_length_m": 0.32142857142857145
+          }
+        },
+        "condenser_coil": {
+          "geometry": {
+            "tube_length_m": 1.3
+          }
+        }
+      },
+      {
+        "fluid": "R134a",
+        "superheat_K": 5,
+        "subcooling_K": 5,
+        "compressor_speed_rpm": 1000,
+        "compressor_displacement_cm3_rev": 90,
+        "compressor_volumetric_efficiency": 0.85,
+        "compressor_isentropic_efficiency": 0.72,
+        "compressor_motor_efficiency": 0.9,
+        "evaporator_air_C": 26,
+        "condenser_air_C": 37,
+        "evaporator_coil": {
+          "geometry": {
+            "tube_length_m": 0.25
+          }
+        },
+        "condenser_coil": {
+          "geometry": {
+            "tube_length_m": 1.5
+          }
+        }
+      }
+    ]
+  },
+  "L4_05": {
+    "level": 4,
+    "task": "Maximise cooling COP with exactly 66 m of active straight tubes shared between the evaporator and condenser. Evaluate every available condenser total length [21, 27, 33, 39, 45] m in that order. Allocate the remainder to the evaporator. Report the best condenser total length in m.",
+    "points": [
+      {
+        "fluid": "R134a",
+        "superheat_K": 5,
+        "subcooling_K": 5,
+        "compressor_speed_rpm": 1000,
+        "compressor_displacement_cm3_rev": 90,
+        "compressor_volumetric_efficiency": 0.85,
+        "compressor_isentropic_efficiency": 0.72,
+        "compressor_motor_efficiency": 0.9,
+        "evaporator_air_C": 26,
+        "condenser_air_C": 40,
+        "evaporator_coil": {
+          "geometry": {
+            "tube_length_m": 0.5357142857142857
+          }
+        },
+        "condenser_coil": {
+          "geometry": {
+            "tube_length_m": 0.7
+          }
+        }
+      },
+      {
+        "fluid": "R134a",
+        "superheat_K": 5,
+        "subcooling_K": 5,
+        "compressor_speed_rpm": 1000,
+        "compressor_displacement_cm3_rev": 90,
+        "compressor_volumetric_efficiency": 0.85,
+        "compressor_isentropic_efficiency": 0.72,
+        "compressor_motor_efficiency": 0.9,
+        "evaporator_air_C": 26,
+        "condenser_air_C": 40,
+        "evaporator_coil": {
+          "geometry": {
+            "tube_length_m": 0.4642857142857143
+          }
+        },
+        "condenser_coil": {
+          "geometry": {
+            "tube_length_m": 0.9
+          }
+        }
+      },
+      {
+        "fluid": "R134a",
+        "superheat_K": 5,
+        "subcooling_K": 5,
+        "compressor_speed_rpm": 1000,
+        "compressor_displacement_cm3_rev": 90,
+        "compressor_volumetric_efficiency": 0.85,
+        "compressor_isentropic_efficiency": 0.72,
+        "compressor_motor_efficiency": 0.9,
+        "evaporator_air_C": 26,
+        "condenser_air_C": 40,
+        "evaporator_coil": {
+          "geometry": {
+            "tube_length_m": 0.39285714285714285
+          }
+        },
+        "condenser_coil": {
+          "geometry": {
+            "tube_length_m": 1.1
+          }
+        }
+      },
+      {
+        "fluid": "R134a",
+        "superheat_K": 5,
+        "subcooling_K": 5,
+        "compressor_speed_rpm": 1000,
+        "compressor_displacement_cm3_rev": 90,
+        "compressor_volumetric_efficiency": 0.85,
+        "compressor_isentropic_efficiency": 0.72,
+        "compressor_motor_efficiency": 0.9,
+        "evaporator_air_C": 26,
+        "condenser_air_C": 40,
+        "evaporator_coil": {
+          "geometry": {
+            "tube_length_m": 0.32142857142857145
+          }
+        },
+        "condenser_coil": {
+          "geometry": {
+            "tube_length_m": 1.3
+          }
+        }
+      },
+      {
+        "fluid": "R134a",
+        "superheat_K": 5,
+        "subcooling_K": 5,
+        "compressor_speed_rpm": 1000,
+        "compressor_displacement_cm3_rev": 90,
+        "compressor_volumetric_efficiency": 0.85,
+        "compressor_isentropic_efficiency": 0.72,
+        "compressor_motor_efficiency": 0.9,
+        "evaporator_air_C": 26,
+        "condenser_air_C": 40,
+        "evaporator_coil": {
+          "geometry": {
+            "tube_length_m": 0.25
+          }
+        },
+        "condenser_coil": {
+          "geometry": {
+            "tube_length_m": 1.5
+          }
+        }
+      }
+    ]
+  },
+  "L4_06": {
+    "level": 4,
+    "task": "Maximise cooling COP with exactly 78 m of active straight tubes shared between the evaporator and condenser. Evaluate every available condenser total length [27, 33, 39, 45, 51] m in that order. Allocate the remainder to the evaporator. Report the best condenser total length in m.",
+    "points": [
+      {
+        "fluid": "R134a",
+        "superheat_K": 5,
+        "subcooling_K": 5,
+        "compressor_speed_rpm": 1000,
+        "compressor_displacement_cm3_rev": 90,
+        "compressor_volumetric_efficiency": 0.85,
+        "compressor_isentropic_efficiency": 0.72,
+        "compressor_motor_efficiency": 0.9,
+        "evaporator_air_C": 26,
+        "condenser_air_C": 28,
+        "evaporator_coil": {
+          "geometry": {
+            "tube_length_m": 0.6071428571428571
+          }
+        },
+        "condenser_coil": {
+          "geometry": {
+            "tube_length_m": 0.9
+          }
+        }
+      },
+      {
+        "fluid": "R134a",
+        "superheat_K": 5,
+        "subcooling_K": 5,
+        "compressor_speed_rpm": 1000,
+        "compressor_displacement_cm3_rev": 90,
+        "compressor_volumetric_efficiency": 0.85,
+        "compressor_isentropic_efficiency": 0.72,
+        "compressor_motor_efficiency": 0.9,
+        "evaporator_air_C": 26,
+        "condenser_air_C": 28,
+        "evaporator_coil": {
+          "geometry": {
+            "tube_length_m": 0.5357142857142857
+          }
+        },
+        "condenser_coil": {
+          "geometry": {
+            "tube_length_m": 1.1
+          }
+        }
+      },
+      {
+        "fluid": "R134a",
+        "superheat_K": 5,
+        "subcooling_K": 5,
+        "compressor_speed_rpm": 1000,
+        "compressor_displacement_cm3_rev": 90,
+        "compressor_volumetric_efficiency": 0.85,
+        "compressor_isentropic_efficiency": 0.72,
+        "compressor_motor_efficiency": 0.9,
+        "evaporator_air_C": 26,
+        "condenser_air_C": 28,
+        "evaporator_coil": {
+          "geometry": {
+            "tube_length_m": 0.4642857142857143
+          }
+        },
+        "condenser_coil": {
+          "geometry": {
+            "tube_length_m": 1.3
+          }
+        }
+      },
+      {
+        "fluid": "R134a",
+        "superheat_K": 5,
+        "subcooling_K": 5,
+        "compressor_speed_rpm": 1000,
+        "compressor_displacement_cm3_rev": 90,
+        "compressor_volumetric_efficiency": 0.85,
+        "compressor_isentropic_efficiency": 0.72,
+        "compressor_motor_efficiency": 0.9,
+        "evaporator_air_C": 26,
+        "condenser_air_C": 28,
+        "evaporator_coil": {
+          "geometry": {
+            "tube_length_m": 0.39285714285714285
+          }
+        },
+        "condenser_coil": {
+          "geometry": {
+            "tube_length_m": 1.5
+          }
+        }
+      },
+      {
+        "fluid": "R134a",
+        "superheat_K": 5,
+        "subcooling_K": 5,
+        "compressor_speed_rpm": 1000,
+        "compressor_displacement_cm3_rev": 90,
+        "compressor_volumetric_efficiency": 0.85,
+        "compressor_isentropic_efficiency": 0.72,
+        "compressor_motor_efficiency": 0.9,
+        "evaporator_air_C": 26,
+        "condenser_air_C": 28,
+        "evaporator_coil": {
+          "geometry": {
+            "tube_length_m": 0.32142857142857145
+          }
+        },
+        "condenser_coil": {
+          "geometry": {
+            "tube_length_m": 1.7
+          }
+        }
+      }
+    ]
+  },
+  "L4_07": {
+    "level": 4,
+    "task": "Maximise cooling COP with exactly 78 m of active straight tubes shared between the evaporator and condenser. Evaluate every available condenser total length [27, 33, 39, 45, 51] m in that order. Allocate the remainder to the evaporator. Report the best condenser total length in m.",
+    "points": [
+      {
+        "fluid": "R134a",
+        "superheat_K": 5,
+        "subcooling_K": 5,
+        "compressor_speed_rpm": 1000,
+        "compressor_displacement_cm3_rev": 90,
+        "compressor_volumetric_efficiency": 0.85,
+        "compressor_isentropic_efficiency": 0.72,
+        "compressor_motor_efficiency": 0.9,
+        "evaporator_air_C": 26,
+        "condenser_air_C": 31,
+        "evaporator_coil": {
+          "geometry": {
+            "tube_length_m": 0.6071428571428571
+          }
+        },
+        "condenser_coil": {
+          "geometry": {
+            "tube_length_m": 0.9
+          }
+        }
+      },
+      {
+        "fluid": "R134a",
+        "superheat_K": 5,
+        "subcooling_K": 5,
+        "compressor_speed_rpm": 1000,
+        "compressor_displacement_cm3_rev": 90,
+        "compressor_volumetric_efficiency": 0.85,
+        "compressor_isentropic_efficiency": 0.72,
+        "compressor_motor_efficiency": 0.9,
+        "evaporator_air_C": 26,
+        "condenser_air_C": 31,
+        "evaporator_coil": {
+          "geometry": {
+            "tube_length_m": 0.5357142857142857
+          }
+        },
+        "condenser_coil": {
+          "geometry": {
+            "tube_length_m": 1.1
+          }
+        }
+      },
+      {
+        "fluid": "R134a",
+        "superheat_K": 5,
+        "subcooling_K": 5,
+        "compressor_speed_rpm": 1000,
+        "compressor_displacement_cm3_rev": 90,
+        "compressor_volumetric_efficiency": 0.85,
+        "compressor_isentropic_efficiency": 0.72,
+        "compressor_motor_efficiency": 0.9,
+        "evaporator_air_C": 26,
+        "condenser_air_C": 31,
+        "evaporator_coil": {
+          "geometry": {
+            "tube_length_m": 0.4642857142857143
+          }
+        },
+        "condenser_coil": {
+          "geometry": {
+            "tube_length_m": 1.3
+          }
+        }
+      },
+      {
+        "fluid": "R134a",
+        "superheat_K": 5,
+        "subcooling_K": 5,
+        "compressor_speed_rpm": 1000,
+        "compressor_displacement_cm3_rev": 90,
+        "compressor_volumetric_efficiency": 0.85,
+        "compressor_isentropic_efficiency": 0.72,
+        "compressor_motor_efficiency": 0.9,
+        "evaporator_air_C": 26,
+        "condenser_air_C": 31,
+        "evaporator_coil": {
+          "geometry": {
+            "tube_length_m": 0.39285714285714285
+          }
+        },
+        "condenser_coil": {
+          "geometry": {
+            "tube_length_m": 1.5
+          }
+        }
+      },
+      {
+        "fluid": "R134a",
+        "superheat_K": 5,
+        "subcooling_K": 5,
+        "compressor_speed_rpm": 1000,
+        "compressor_displacement_cm3_rev": 90,
+        "compressor_volumetric_efficiency": 0.85,
+        "compressor_isentropic_efficiency": 0.72,
+        "compressor_motor_efficiency": 0.9,
+        "evaporator_air_C": 26,
+        "condenser_air_C": 31,
+        "evaporator_coil": {
+          "geometry": {
+            "tube_length_m": 0.32142857142857145
+          }
+        },
+        "condenser_coil": {
+          "geometry": {
+            "tube_length_m": 1.7
+          }
+        }
+      }
+    ]
+  },
+  "L4_08": {
+    "level": 4,
+    "task": "Maximise cooling COP with exactly 78 m of active straight tubes shared between the evaporator and condenser. Evaluate every available condenser total length [27, 33, 39, 45, 51] m in that order. Allocate the remainder to the evaporator. Report the best condenser total length in m.",
+    "points": [
+      {
+        "fluid": "R134a",
+        "superheat_K": 5,
+        "subcooling_K": 5,
+        "compressor_speed_rpm": 1000,
+        "compressor_displacement_cm3_rev": 90,
+        "compressor_volumetric_efficiency": 0.85,
+        "compressor_isentropic_efficiency": 0.72,
+        "compressor_motor_efficiency": 0.9,
+        "evaporator_air_C": 26,
+        "condenser_air_C": 34,
+        "evaporator_coil": {
+          "geometry": {
+            "tube_length_m": 0.6071428571428571
+          }
+        },
+        "condenser_coil": {
+          "geometry": {
+            "tube_length_m": 0.9
+          }
+        }
+      },
+      {
+        "fluid": "R134a",
+        "superheat_K": 5,
+        "subcooling_K": 5,
+        "compressor_speed_rpm": 1000,
+        "compressor_displacement_cm3_rev": 90,
+        "compressor_volumetric_efficiency": 0.85,
+        "compressor_isentropic_efficiency": 0.72,
+        "compressor_motor_efficiency": 0.9,
+        "evaporator_air_C": 26,
+        "condenser_air_C": 34,
+        "evaporator_coil": {
+          "geometry": {
+            "tube_length_m": 0.5357142857142857
+          }
+        },
+        "condenser_coil": {
+          "geometry": {
+            "tube_length_m": 1.1
+          }
+        }
+      },
+      {
+        "fluid": "R134a",
+        "superheat_K": 5,
+        "subcooling_K": 5,
+        "compressor_speed_rpm": 1000,
+        "compressor_displacement_cm3_rev": 90,
+        "compressor_volumetric_efficiency": 0.85,
+        "compressor_isentropic_efficiency": 0.72,
+        "compressor_motor_efficiency": 0.9,
+        "evaporator_air_C": 26,
+        "condenser_air_C": 34,
+        "evaporator_coil": {
+          "geometry": {
+            "tube_length_m": 0.4642857142857143
+          }
+        },
+        "condenser_coil": {
+          "geometry": {
+            "tube_length_m": 1.3
+          }
+        }
+      },
+      {
+        "fluid": "R134a",
+        "superheat_K": 5,
+        "subcooling_K": 5,
+        "compressor_speed_rpm": 1000,
+        "compressor_displacement_cm3_rev": 90,
+        "compressor_volumetric_efficiency": 0.85,
+        "compressor_isentropic_efficiency": 0.72,
+        "compressor_motor_efficiency": 0.9,
+        "evaporator_air_C": 26,
+        "condenser_air_C": 34,
+        "evaporator_coil": {
+          "geometry": {
+            "tube_length_m": 0.39285714285714285
+          }
+        },
+        "condenser_coil": {
+          "geometry": {
+            "tube_length_m": 1.5
+          }
+        }
+      },
+      {
+        "fluid": "R134a",
+        "superheat_K": 5,
+        "subcooling_K": 5,
+        "compressor_speed_rpm": 1000,
+        "compressor_displacement_cm3_rev": 90,
+        "compressor_volumetric_efficiency": 0.85,
+        "compressor_isentropic_efficiency": 0.72,
+        "compressor_motor_efficiency": 0.9,
+        "evaporator_air_C": 26,
+        "condenser_air_C": 34,
+        "evaporator_coil": {
+          "geometry": {
+            "tube_length_m": 0.32142857142857145
+          }
+        },
+        "condenser_coil": {
+          "geometry": {
+            "tube_length_m": 1.7
+          }
+        }
+      }
+    ]
+  },
+  "L4_09": {
+    "level": 4,
+    "task": "Maximise cooling COP with exactly 78 m of active straight tubes shared between the evaporator and condenser. Evaluate every available condenser total length [27, 33, 39, 45, 51] m in that order. Allocate the remainder to the evaporator. Report the best condenser total length in m.",
+    "points": [
+      {
+        "fluid": "R134a",
+        "superheat_K": 5,
+        "subcooling_K": 5,
+        "compressor_speed_rpm": 1000,
+        "compressor_displacement_cm3_rev": 90,
+        "compressor_volumetric_efficiency": 0.85,
+        "compressor_isentropic_efficiency": 0.72,
+        "compressor_motor_efficiency": 0.9,
+        "evaporator_air_C": 26,
+        "condenser_air_C": 37,
+        "evaporator_coil": {
+          "geometry": {
+            "tube_length_m": 0.6071428571428571
+          }
+        },
+        "condenser_coil": {
+          "geometry": {
+            "tube_length_m": 0.9
+          }
+        }
+      },
+      {
+        "fluid": "R134a",
+        "superheat_K": 5,
+        "subcooling_K": 5,
+        "compressor_speed_rpm": 1000,
+        "compressor_displacement_cm3_rev": 90,
+        "compressor_volumetric_efficiency": 0.85,
+        "compressor_isentropic_efficiency": 0.72,
+        "compressor_motor_efficiency": 0.9,
+        "evaporator_air_C": 26,
+        "condenser_air_C": 37,
+        "evaporator_coil": {
+          "geometry": {
+            "tube_length_m": 0.5357142857142857
+          }
+        },
+        "condenser_coil": {
+          "geometry": {
+            "tube_length_m": 1.1
+          }
+        }
+      },
+      {
+        "fluid": "R134a",
+        "superheat_K": 5,
+        "subcooling_K": 5,
+        "compressor_speed_rpm": 1000,
+        "compressor_displacement_cm3_rev": 90,
+        "compressor_volumetric_efficiency": 0.85,
+        "compressor_isentropic_efficiency": 0.72,
+        "compressor_motor_efficiency": 0.9,
+        "evaporator_air_C": 26,
+        "condenser_air_C": 37,
+        "evaporator_coil": {
+          "geometry": {
+            "tube_length_m": 0.4642857142857143
+          }
+        },
+        "condenser_coil": {
+          "geometry": {
+            "tube_length_m": 1.3
+          }
+        }
+      },
+      {
+        "fluid": "R134a",
+        "superheat_K": 5,
+        "subcooling_K": 5,
+        "compressor_speed_rpm": 1000,
+        "compressor_displacement_cm3_rev": 90,
+        "compressor_volumetric_efficiency": 0.85,
+        "compressor_isentropic_efficiency": 0.72,
+        "compressor_motor_efficiency": 0.9,
+        "evaporator_air_C": 26,
+        "condenser_air_C": 37,
+        "evaporator_coil": {
+          "geometry": {
+            "tube_length_m": 0.39285714285714285
+          }
+        },
+        "condenser_coil": {
+          "geometry": {
+            "tube_length_m": 1.5
+          }
+        }
+      },
+      {
+        "fluid": "R134a",
+        "superheat_K": 5,
+        "subcooling_K": 5,
+        "compressor_speed_rpm": 1000,
+        "compressor_displacement_cm3_rev": 90,
+        "compressor_volumetric_efficiency": 0.85,
+        "compressor_isentropic_efficiency": 0.72,
+        "compressor_motor_efficiency": 0.9,
+        "evaporator_air_C": 26,
+        "condenser_air_C": 37,
+        "evaporator_coil": {
+          "geometry": {
+            "tube_length_m": 0.32142857142857145
+          }
+        },
+        "condenser_coil": {
+          "geometry": {
+            "tube_length_m": 1.7
+          }
+        }
+      }
+    ]
+  },
+  "L4_10": {
+    "level": 4,
+    "task": "Maximise cooling COP with exactly 78 m of active straight tubes shared between the evaporator and condenser. Evaluate every available condenser total length [27, 33, 39, 45, 51] m in that order. Allocate the remainder to the evaporator. Report the best condenser total length in m.",
+    "points": [
+      {
+        "fluid": "R134a",
+        "superheat_K": 5,
+        "subcooling_K": 5,
+        "compressor_speed_rpm": 1000,
+        "compressor_displacement_cm3_rev": 90,
+        "compressor_volumetric_efficiency": 0.85,
+        "compressor_isentropic_efficiency": 0.72,
+        "compressor_motor_efficiency": 0.9,
+        "evaporator_air_C": 26,
+        "condenser_air_C": 40,
+        "evaporator_coil": {
+          "geometry": {
+            "tube_length_m": 0.6071428571428571
+          }
+        },
+        "condenser_coil": {
+          "geometry": {
+            "tube_length_m": 0.9
+          }
+        }
+      },
+      {
+        "fluid": "R134a",
+        "superheat_K": 5,
+        "subcooling_K": 5,
+        "compressor_speed_rpm": 1000,
+        "compressor_displacement_cm3_rev": 90,
+        "compressor_volumetric_efficiency": 0.85,
+        "compressor_isentropic_efficiency": 0.72,
+        "compressor_motor_efficiency": 0.9,
+        "evaporator_air_C": 26,
+        "condenser_air_C": 40,
+        "evaporator_coil": {
+          "geometry": {
+            "tube_length_m": 0.5357142857142857
+          }
+        },
+        "condenser_coil": {
+          "geometry": {
+            "tube_length_m": 1.1
+          }
+        }
+      },
+      {
+        "fluid": "R134a",
+        "superheat_K": 5,
+        "subcooling_K": 5,
+        "compressor_speed_rpm": 1000,
+        "compressor_displacement_cm3_rev": 90,
+        "compressor_volumetric_efficiency": 0.85,
+        "compressor_isentropic_efficiency": 0.72,
+        "compressor_motor_efficiency": 0.9,
+        "evaporator_air_C": 26,
+        "condenser_air_C": 40,
+        "evaporator_coil": {
+          "geometry": {
+            "tube_length_m": 0.4642857142857143
+          }
+        },
+        "condenser_coil": {
+          "geometry": {
+            "tube_length_m": 1.3
+          }
+        }
+      },
+      {
+        "fluid": "R134a",
+        "superheat_K": 5,
+        "subcooling_K": 5,
+        "compressor_speed_rpm": 1000,
+        "compressor_displacement_cm3_rev": 90,
+        "compressor_volumetric_efficiency": 0.85,
+        "compressor_isentropic_efficiency": 0.72,
+        "compressor_motor_efficiency": 0.9,
+        "evaporator_air_C": 26,
+        "condenser_air_C": 40,
+        "evaporator_coil": {
+          "geometry": {
+            "tube_length_m": 0.39285714285714285
+          }
+        },
+        "condenser_coil": {
+          "geometry": {
+            "tube_length_m": 1.5
+          }
+        }
+      },
+      {
+        "fluid": "R134a",
+        "superheat_K": 5,
+        "subcooling_K": 5,
+        "compressor_speed_rpm": 1000,
+        "compressor_displacement_cm3_rev": 90,
+        "compressor_volumetric_efficiency": 0.85,
+        "compressor_isentropic_efficiency": 0.72,
+        "compressor_motor_efficiency": 0.9,
+        "evaporator_air_C": 26,
+        "condenser_air_C": 40,
+        "evaporator_coil": {
+          "geometry": {
+            "tube_length_m": 0.32142857142857145
+          }
+        },
+        "condenser_coil": {
+          "geometry": {
+            "tube_length_m": 1.7
+          }
+        }
+      }
+    ]
+  }
+}

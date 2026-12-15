@@ -1,0 +1,97 @@
+{
+  "L1_L2": [
+    {
+      "type": "function",
+      "function": {
+        "name": "cycle",
+        "description": "One single-stage saturated-temperature cycle. SI except stated units. No line losses, fans or motor heat return. Efficiency fractions.",
+        "parameters": {
+          "properties": {
+            "Te_C": {
+              "title": "Te C",
+              "type": "number"
+            },
+            "Tc_C": {
+              "title": "Tc C",
+              "type": "number"
+            },
+            "fluid": {
+              "title": "Fluid",
+              "type": "string"
+            },
+            "superheat_K": {
+              "title": "Superheat K",
+              "type": "number"
+            },
+            "subcooling_K": {
+              "title": "Subcooling K",
+              "type": "number"
+            },
+            "isentropic_efficiency": {
+              "title": "Isentropic Efficiency",
+              "type": "number"
+            },
+            "motor_efficiency": {
+              "title": "Motor Efficiency",
+              "type": "number"
+            },
+            "volumetric_efficiency": {
+              "title": "Volumetric Efficiency",
+              "type": "number"
+            },
+            "displacement_cm3_rev": {
+              "title": "Displacement Cm3 Rev",
+              "type": "number"
+            },
+            "speed_rpm": {
+              "title": "Speed Rpm",
+              "type": "number"
+            }
+          },
+          "required": [
+            "Te_C",
+            "Tc_C",
+            "fluid",
+            "superheat_K",
+            "subcooling_K",
+            "isentropic_efficiency",
+            "motor_efficiency",
+            "volumetric_efficiency",
+            "displacement_cm3_rev",
+            "speed_rpm"
+          ],
+          "title": "cycleArguments",
+          "type": "object"
+        }
+      }
+    }
+  ],
+  "L3_L4": [
+    {
+      "type": "function",
+      "function": {
+        "name": "solve_refrigeration",
+        "description": "单级制冷，默认双侧几何盘管。inputs 可用 compressor_speed_rpm、compressor_map、\n        evaporator_coil、condenser_coil 等。盘管示例 {\"condenser_coil\":{\"geometry\":{\"tube_length_m\":1.2573}}}。\n        几何风量用 *_coil.air_mass_flow_kg_s。图谱为单转速。返回实际请求、指标和诊断。\n        ",
+        "parameters": {
+          "properties": {
+            "inputs": {
+              "additionalProperties": true,
+              "title": "Inputs",
+              "type": "object"
+            },
+            "full": {
+              "default": false,
+              "title": "Full",
+              "type": "boolean"
+            }
+          },
+          "required": [
+            "inputs"
+          ],
+          "title": "solve_refrigerationArguments",
+          "type": "object"
+        }
+      }
+    }
+  ]
+}

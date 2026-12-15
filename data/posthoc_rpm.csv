@@ -1,0 +1,31 @@
+tag,mode,case,status,error,cooling_kW,power_kW,cop
+DL3_02,original,1,error,"Saturation pressure [349659 Pa] corresponding to T [278.15 K] is within 1e-4 % of given p [349659 Pa] : PropsSI(""D"",""T"",278.15,""P"",349658.6079,""R134a"")",,,
+DL3_02,diagnostic_only,1,error,"Saturation pressure [349659 Pa] corresponding to T [278.15 K] is within 1e-4 % of given p [349659 Pa] : PropsSI(""D"",""T"",278.15,""P"",349658.6079,""R134a"")",,,
+DL3_06,original,1,ran,,0.003201,0.00087,3.680482
+DL3_06,original,2,ran,,0.00319,0.000869,3.668954
+DL3_06,diagnostic_only,1,ran,,2.647034,0.949789,2.78697
+DL3_06,diagnostic_only,2,ran,,2.304414,0.905753,2.544196
+DL3_08,original,1,ran,,0.002842,0.000827,3.435466
+DL3_08,original,2,ran,,0.002842,0.000827,3.435466
+DL3_08,diagnostic_only,1,ran,,3.252968,0.911431,3.569079
+DL3_08,diagnostic_only,2,ran,,3.252931,0.911429,3.569045
+DL4_07,original,1,ran,,0.001378,0.000446,3.092199
+DL4_07,original,2,ran,,0.001378,0.000446,3.092199
+DL4_07,original,3,ran,,0.001378,0.000446,3.092199
+DL4_07,original,4,ran,,0.001378,0.000446,3.092199
+DL4_07,original,5,ran,,0.001378,0.000446,3.092199
+DL4_07,diagnostic_only,1,ran,,1.378049,0.445653,3.092199
+DL4_07,diagnostic_only,2,ran,,1.378049,0.445653,3.092199
+DL4_07,diagnostic_only,3,ran,,1.378049,0.445653,3.092199
+DL4_07,diagnostic_only,4,ran,,1.378049,0.445653,3.092199
+DL4_07,diagnostic_only,5,ran,,1.378049,0.445653,3.092199
+DL4_08,original,1,ran,,,,
+DL4_08,original,2,ran,,,,
+DL4_08,original,3,ran,,,,
+DL4_08,original,4,ran,,,,
+DL4_08,original,5,ran,,,,
+DL4_08,diagnostic_only,1,ran,,,,
+DL4_08,diagnostic_only,2,ran,,,,
+DL4_08,diagnostic_only,3,ran,,,,
+DL4_08,diagnostic_only,4,ran,,,,
+DL4_08,diagnostic_only,5,ran,,,,
